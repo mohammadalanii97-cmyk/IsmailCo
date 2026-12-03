@@ -10,6 +10,12 @@ This repository is the home for all IsmailCo work: video production, business au
 - Full details: `company/ISMAILCO_JORDAN.md` (our company) and `company/ISMAILIYA_GROUP.md` (parent group).
 - Company facts and numbers come from an older profile — confirm before putting them in a public video.
 
+## Current focus
+- **bioMérieux only for now:** VITEK 2 Compact (15/30/60) and VITEK COMPACT PRO, BacT/ALERT (120/240/480), VIDAS and mini VIDAS.
+- Each video should explain the device **and** the kits/consumables used with it.
+- **Do not** make BIOFIRE content.
+- Product knowledge base: `products/biomerieux/`. Check facts against official bioMérieux material before publishing.
+
 ## How we work
 - Read this file at the start of every session. It is the source of truth for rules and style.
 - Before making a video, review `brand/` and the relevant material in `references/`.
@@ -21,6 +27,7 @@ This repository is the home for all IsmailCo work: video production, business au
 | Folder | Purpose |
 |---|---|
 | `company/` | Company knowledge: parent group, Ismailco Jordan, source documents |
+| `products/` | Product knowledge per brand (devices, kits, selling points, video angles) |
 | `brand/` | Brand identity: voice, colors, fonts, logo usage |
 | `references/images/` | Reference pictures (style, mood, layout) |
 | `references/videos/` | Example videos / links to videos we want to resemble |
