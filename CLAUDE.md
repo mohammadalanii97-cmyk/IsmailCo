@@ -2,6 +2,12 @@
 
 This repository is the home for all IsmailCo work: video production, business automations, and supporting assets.
 
+## Who we are
+- **Ismailco Medical (Jordan)** — the Jordanian branch of **Ismailiya Medical Company** (Iraq, est. 1979).
+- Medical supplier: laboratory systems, pharmaceuticals, medical equipment, maintenance.
+- Full details: `company/ISMAILCO_JORDAN.md` (our company) and `company/ISMAILIYA_GROUP.md` (parent group).
+- Company facts and numbers come from an older profile — confirm before putting them in a public video.
+
 ## How we work
 - Read this file at the start of every session. It is the source of truth for rules and style.
 - Before making a video, review `brand/` and the relevant material in `references/`.
@@ -12,6 +18,7 @@ This repository is the home for all IsmailCo work: video production, business au
 ## Repository layout
 | Folder | Purpose |
 |---|---|
+| `company/` | Company knowledge: parent group, Ismailco Jordan, source documents |
 | `brand/` | Brand identity: voice, colors, fonts, logo usage |
 | `references/images/` | Reference pictures (style, mood, layout) |
 | `references/videos/` | Example videos / links to videos we want to resemble |
@@ -37,5 +44,5 @@ _To be filled in as automations are added._
 - Document every automation in its own README inside `automations/`.
 
 ## Open questions
-- What does IsmailCo do / sell, and who is the audience?
+- Who exactly is the video audience (doctors, lab managers, hospitals, general public)?
 - Which platforms are the videos for?
