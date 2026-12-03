@@ -11,10 +11,11 @@ This repository is the home for all IsmailCo work: video production, business au
 - Company facts and numbers come from an older profile — confirm before putting them in a public video.
 
 ## Current focus
-- **bioMérieux only for now:** VITEK 2 Compact (15/30/60) and VITEK COMPACT PRO, BacT/ALERT (120/240/480), VIDAS and mini VIDAS.
-- Each video should explain the device **and** the kits/consumables used with it.
+- **bioMérieux only for now:** VITEK 2 COMPACT (15/30/60), VITEK COMPACT PRO, VITEK MS PRIME, BACT/ALERT 3D (120/240/480 = 2×240) and BACT/ALERT VIRTUO, VIDAS and mini VIDAS.
+- Each video explains the device **and** its kits/consumables; all kits for these devices are in scope.
 - **Do not** make BIOFIRE content.
-- Product knowledge base: `products/biomerieux/`. Check facts against official bioMérieux material before publishing.
+- Product knowledge base: `products/biomerieux/` (facts marked ✅ come from official bioMérieux pages/brochures in `products/biomerieux/docs/`). Use only ✅ facts in public videos; confirm the rest with the team.
+- Ismailco is bioMérieux's exclusive distributor in Jordan since 2008 (company site: https://ismailcomedical.com).
 
 ## How we work
 - Read this file at the start of every session. It is the source of truth for rules and style.

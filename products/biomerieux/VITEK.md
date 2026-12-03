@@ -1,63 +1,94 @@
-# VITEK — Microbial Identification & AST
+# VITEK SOLUTIONS — Identification & AST
 
-## What it does
-Automated **identification (ID)** of bacteria and yeasts, and **antimicrobial susceptibility testing (AST)**: which antibiotics will work against the organism and at what concentration (MIC).
+## 1. VITEK 2 COMPACT ✅
+Compact, automated instrument for **microbial identification (ID)** and **antibiotic susceptibility testing (AST)**.
 
-## VITEK 2 Compact — models
-| Model | Card capacity | Typical lab |
+| Item | Official info |
+|---|---|
+| Models | **15, 30 or 60 cards**; capacity can be increased as the lab grows ✅ |
+| Time to result | ID/AST results **in as little as 6–8 hours** ✅ |
+| Connectivity | Up to **4 instruments on one VITEK 2 PC**; bidirectional LIS; VITEK 2 PC Remote Access ✅ |
+| Expert software | **ADVANCED EXPERT SYSTEM (AES)** validates every AST result and shows the resistance-mechanism phenotype with color codes; **BIOART** reporting tool ✅ |
+| Weight | 75 kg (all models) ✅ |
+| Environment | 15–30 °C, 20–80 % humidity, up to 2000 m ✅ |
+
+**Workflow (official, good for an explainer video)** ✅
+1. After primary isolation, prepare a simple standardized inoculum (organism suspension in saline).
+2. Place the inoculum into the **VITEK 2 Cassette**.
+3. Card and sample are linked by **barcode**.
+4. Load the cassette: the instrument does all the following steps (filling, sealing, incubation, reading) by itself.
+5. Results are auto-validated and sent to the LIS.
+
+*Detail to confirm with our application team: saline concentration (0.45 %) and McFarland reading with DensiCHEK Plus.*
+
+## 2. VITEK COMPACT PRO ✅ (new generation)
+"Most efficient workflow. Fastest routine ID & AST results. Microbiology expertise."
+
+| Item | Official info |
+|---|---|
+| Capacity | **15 cards, upgradeable to 30 or 60** ✅ |
+| Speed | Routine AST as early as **6–8 h**, with preliminary results ✅ |
+| Workflow | Cassette loading/processing up to **20 % faster** vs VITEK 2 COMPACT; **40–50 % fewer workflow steps** ✅ |
+| User interface | Guided workflow with illustrations; full traceability ✅ |
+| AES database | **15,500 antibiotic–organism combinations, 3,800+ phenotypes** ✅ |
+| Standards | MICs compliant with **EUCAST / CLSI / FDA** ✅ |
+| Middleware | Fully integrated with **MAESTRIA** ✅ |
+| Cards | Uses **the same VITEK 2 ID & AST cards** ✅ |
+| Size / weight | 76 W × 68 H × 67 D cm; ~82 kg; 100–240 VAC, 450 W ✅ |
+| Security | Enhanced cybersecurity ✅ |
+
+## 3. VITEK 2 ID & AST CARDS (kits) ✅
+Self-contained, disposable, closed cards with pre-applied barcodes; one saline inoculum for both ID and AST; **up to 50 % fewer preparation steps**; **50 % less waste/biohazard cost** (bioMérieux data).
+
+**Identification cards** (2025 brochure, KB 9.04)
+| Card | For | Organisms |
 |---|---|---|
-| VITEK 2 Compact 15 | 15 cards | Small labs / small hospitals |
-| VITEK 2 Compact 30 | 30 cards | Medium hospitals and private labs |
-| VITEK 2 Compact 60 | 60 cards | Large hospital and central labs |
+| **GN** | Gram-negative bacilli | 201 |
+| **GP** | Gram-positive cocci & bacilli | 135 |
+| **ANC** | Anaerobes & Corynebacteria | 104 |
+| **NH** | Neisseria & Haemophilus | 36 |
+| **YST** | Yeast | 63 |
 
-Same technology across models; the difference is throughput.
-
-## How it works (step by step — good for an explainer video)
-1. Pick colonies from a **pure culture** on an agar plate.
-2. Make a suspension in **0.45% saline** and adjust turbidity to the required **McFarland** standard using the **DensiCHEK Plus** densitometer.
-3. Place tube + card in the **cassette** (the card's straw dips into the tube).
-4. Load into the instrument: cards are **filled by vacuum**, **sealed**, and placed in the **incubator**.
-5. The optical system **reads each well repeatedly** (colorimetric / turbidity changes) during incubation.
-6. Software gives the **ID** and **MIC values**; the **Advanced Expert System (AES)** checks AST results for consistency and flags resistance phenotypes (e.g. ESBL, MRSA, carbapenemase-related patterns).
-7. Results go to the lab information system (LIS), optionally through bioMérieux middleware (e.g. **Myla**).
-
-## Kits (consumables) — the cards
-Each card has 64 micro-wells with dried substrates (ID) or antibiotics (AST).
-
-**ID cards**
-| Card | Organisms |
+**AST cards**
+| Card family | Coverage |
 |---|---|
-| GN | Gram-negative bacilli |
-| GP | Gram-positive cocci and bacilli |
-| YST | Yeasts and yeast-like organisms |
-| NH | Neisseria, Haemophilus and other fastidious organisms |
-| ANC | Anaerobes and Corynebacteria |
-| BCL | Bacillus and related spore-forming bacilli |
+| Gram-negative bacilli (AST-N / AST-GN…) | **86 antimicrobials** incl. imipenem-relebactam, meropenem-vaborbactam, **ESBL test** |
+| Staphylococci / Enterococci (AST-P…) | **68 antimicrobials**, 4 high-level aminoglycoside screens, **ICR test** (inducible clindamycin resistance) |
+| Streptococci (AST-ST…) | **18 antimicrobials**, ICR test, gentamicin synergy |
+| Yeast (AST-YS…) | **6 antifungals** |
 
-**AST cards** (numbered panels; the exact numbers sold in Jordan: TBD)
-| Card family | For |
+EUCAST and CLSI formulations, including specific **urinary** and **MDRO** cards ✅.
+**TODO:** exact card references (e.g. AST-N…, AST-P…) registered and sold in Jordan.
+
+## 4. VITEK MS PRIME ✅
+New-generation **MALDI-TOF** mass spectrometry for routine microbial ID: identification **within minutes**.
+
+| Item | Official info |
 |---|---|
-| AST-N… | Gram-negative bacteria |
-| AST-P… | Staphylococci / Enterococci |
-| AST-ST… | Streptococci (incl. S. pneumoniae) |
-| AST-YS… | Yeasts (antifungal susceptibility) |
+| Capacity | **Continuous Load & Go: up to 16 slides / 768 samples** ✅ |
+| Urgent samples | **One-click slide prioritization** without stopping the current slide ✅ |
+| Prep | One simple protocol per organism group ✅ |
+| Database | IVD database regularly updated (KB 3.3 adds anaerobes, mycobacteria, Nocardia, moulds); 10–12 strains per species ✅ |
+| Hardware | Benchtop with on-board PC; **lifetime laser**; automated fine tuning when idle ✅ |
+| Integration | With VITEK 2 via **MAESTRIA** → same-day ID + AST ✅ |
+| Research | SARAMIS RUO database option ✅ |
 
-**Other consumables:** 0.45% saline, polystyrene tubes, DensiCHEK Plus calibration standards, cassettes.
-
-## Selling points (for scripts)
-- Standardized, automated ID + AST in one system → less manual work, fewer errors
-- Same-day results for many organisms vs. 2–3 days with manual methods (*verify exact times*)
-- Expert System supports antimicrobial stewardship
-- Scalable: 15 → 30 → 60 as the lab grows
-
-## VITEK COMPACT PRO
-Newer generation of the VITEK compact line. **Specs, capacity and differences vs. VITEK 2 Compact: TBD — need official brochure.**
-
-## "VITEK PRIME" — needs clarification
-bioMérieux's **VITEK MS PRIME** is a MALDI-TOF mass spectrometry system for fast identification. Confirm with the team whether this is the product meant, and whether it is in or out of focus.
+**VITEK MS PRIME reagents (kits)** ✅
+| Product | REF | Content / use |
+|---|---|---|
+| VITEK MS-DS target slides | 410893 | 8 × 4 disposable slides, 48 spots each, barcoded, no cleaning |
+| VITEK MS SMARTCALIBRANT | 423710 | 5 × 0.2 mL ready-to-use E. coli calibrant |
+| VITEK MS-CHCA matrix | 411071 | 5 × 0.5 mL ready-to-use matrix |
+| VITEK MS-FA formic acid | 411072 | 5 × 0.5 mL, for yeasts & fungi |
+| VITEK PICKME pen / nibs | 423546 / 423551 | Standardized colony picking and smearing |
+| VITEK MS Mould kit | 415680 | 100 tests, inactivation + extraction for moulds |
+| VITEK MS Mycobacterium/Nocardia kit | 4704630 (solid); 415659 + 421564 (liquid) | 100 tests; inactivation allows handling outside BSL-3 |
+| VITEK MITUBE | — | ID of Gram-negatives **directly from positive BACT/ALERT bottles** |
 
 ## Video angles
-- "From colony to result": the 7 steps above as a 30–60 s explainer
-- Which model fits your lab: 15 vs 30 vs 60
-- Card guide: which card for which organism
-- Why AST matters: antimicrobial resistance in Jordan
+- "From colony to result": the 5 VITEK workflow steps in 30–60 s
+- COMPACT PRO: what's new (20 % faster loading, 40–50 % fewer steps)
+- Card guide: GN / GP / ANC / NH / YST, and which AST card for which organism
+- AES explained: how VITEK flags ESBL, MRSA and carbapenem resistance
+- VITEK MS PRIME: "ID in minutes", Load & Go, urgent priority button
+- Full chain: BACT/ALERT → MS PRIME → VITEK AST

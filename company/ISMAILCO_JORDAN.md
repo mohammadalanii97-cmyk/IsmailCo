@@ -2,15 +2,46 @@
 
 The Jordanian branch of the Ismailiya group. **This is the company our videos and automations are for.**
 
-## What we do
-Specialists in **laboratory equipment (lab diagnostics) in Jordan**: supply, installation, support and preventive maintenance.
+## Overview (from ismailcomedical.com)
+- **Established 2008**, Amman, Jordan. Leading supplier of laboratory equipment and reagents; **core business: microbiology lab solutions** for clinical and industry labs.
+- **Exclusive distributor of bioMérieux (France) since 2008.**
+- Website claim: **90 % market share in automated microbiology labs** in private, MOH and RMS hospitals (*confirm before using publicly*).
+- Sales split (website): ~80 % clinical diagnostics, ~20 % industrial microbiology.
+- **Vision:** To be Jordan's number one company providing full microbiology solutions that give the fastest and most accurate lab results for labs, doctors and patients.
+- **Mission:** To provide the best possible service to our customers in knowledge and education, beside practical support, by representing the best worldwide diagnostic companies and delivering the latest technologies to labs.
+- **Services:** complete microbiology solutions (clinical & industry) · **24/7 after-sales service** · continuous scientific education for end users.
+- **Strategy pillars:** Our Team · Our Customers · Our Performance (after-sales).
+
+## Team (from website — check it is current)
+| Name | Role |
+|---|---|
+| Dr. Mwafaq Al-Ane | CEO |
+| Eng. Esam Al-Aane | General Manager |
+| Eng. Ala'a Almasri | Sales Manager |
+| Sharaf Alzo'bi | Service Engineer |
+| Raghda Assaf | Application Specialist & Sales |
+| Zaineh Isrewi | Application Specialist & Sales |
+| Nisreen Al-Iswed | Administration & Logistics |
+| Amani Ma'ali | Administration & Logistics |
+| Mohammad Yahiya | Accounting Manager |
+| Mohammad Jaber | Legal Accountant |
+| Omaimah Al-Ardah, Mohammad Bataineh | (roles not listed) |
+
+## Contact (public, from website)
+- Tel: +962 6 5664605 · Mobile: +962 795633189 · Fax: +962 6 5664671
+- Email: alaa@ismailcomedical.com · PO Box 16122, Amman, Jordan
+- Website: https://ismailcomedical.com
+
+## Product range on the website
+- **Clinical:** automated microbiology (VITEK 2 COMPACT, VITEK MS, BACT/ALERT 3D & VIRTUO, PREVI COLOR GRAM), manual microbiology (API ID strips, ETEST, CHROMID, bi-plates, RAPIDEC CARBA NP, fungal media), immunoassay (VIDAS, mini VIDAS, VIDAS 3), molecular (BIOFIRE FilmArray, NUCLISENS easyMAG/EasyQ, ARGENE), clinical chemistry (**Thermo Fisher Indiko / Indiko Plus**)
+- **Industry:** food (VIDAS food pathogens, TEMPO, culture media, Smasher, Dilumat), pharma (ENDONEXT, 3P, BIOBALL, SCANRDI, sterility media, BACT/ALERT VIRTUO platelets), blood bank, veterinary
 
 ## Agencies (brands we represent)
 | Brand | Origin | Notes |
 |---|---|---|
 | **bioMérieux** | France | **Main focus right now.** In vitro diagnostics: microbiology, immunoassay, molecular |
 | **Agena Bioscience** | Germany / USA | Molecular (MassARRAY genetic testing) |
-| **Thermo Fisher Scientific** | USA | Part of the portfolio — which product lines: TBD |
+| **Thermo Fisher Scientific** | USA | Clinical chemistry: Indiko / Indiko Plus (per website) |
 | **MMQC** | TBD | Molecular — kits / preventive maintenance (details TBD) |
 
 ## Customers
@@ -30,10 +61,11 @@ Specialists in **laboratory equipment (lab diagnostics) in Jordan**: supply, ins
 Dallah Medical Co. (importation, storage, registration, logistics), Ismailiya Logistic Office (Amman), Beverly Medical Trading.
 
 ## Online presence
-- Facebook page: https://www.facebook.com/share/1ACfYZ4pev/ (content not yet reviewed — Facebook can't be read from this environment)
+- Website: https://ismailcomedical.com (WordPress)
+- Facebook page: https://www.facebook.com/share/1ACfYZ4pev/ (not reviewed — Facebook requires login; send screenshots)
 
 ## To fill in
-- Exact Thermo Fisher product lines; what MMQC is and what we supply from it
-- Key bioMérieux products we push (e.g. VITEK, BacT/ALERT, VIDAS, BIOFIRE?)
-- Team, address, phone, email, other social accounts
-- Own logo / colors (or the group's)
+- What MMQC is and what we supply from it
+- Which VIDAS instruments are installed / sold (VIDAS, mini VIDAS, VIDAS 3, KUBE)
+- Exact kit references registered in Jordan
+- Logo files (website uses red #BF2228)
