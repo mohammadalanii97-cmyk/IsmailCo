@@ -1,0 +1,41 @@
+# IsmailCo — Working Rules for Claude
+
+This repository is the home for all IsmailCo work: video production, business automations, and supporting assets.
+
+## How we work
+- Read this file at the start of every session. It is the source of truth for rules and style.
+- Before making a video, review `brand/` and the relevant material in `references/`.
+- Each video gets its own folder under `videos/` (copy `videos/_template/`). Name folders `YYYY-MM-DD-short-slug`.
+- Keep raw reference material in `references/`; never overwrite or delete it.
+- Large media files (video renders, raw footage) should not be committed unless agreed — keep final exports small or link to them.
+
+## Repository layout
+| Folder | Purpose |
+|---|---|
+| `brand/` | Brand identity: voice, colors, fonts, logo usage |
+| `references/images/` | Reference pictures (style, mood, layout) |
+| `references/videos/` | Example videos / links to videos we want to resemble |
+| `references/notes/` | Notes on what we like in each reference |
+| `videos/` | One folder per video project (script, shot list, assets, exports) |
+| `automations/` | Business automation scripts and workflows |
+| `scripts/` | Helper tools (rendering, file conversion, etc.) |
+| `assets/` | Shared music, sound effects, fonts, logos |
+
+## Video rules
+_To be filled in once references are reviewed._
+- Format / aspect ratio: TBD (e.g. 9:16 for Reels/TikTok/Shorts, 16:9 for YouTube)
+- Length: TBD
+- Language(s): TBD
+- Hook: the first 1–3 seconds must grab attention
+- Captions / on-screen text style: TBD
+- Music & pacing: TBD
+- Call to action / ending: TBD
+
+## Automation rules
+_To be filled in as automations are added._
+- Never commit secrets (API keys, passwords). Use environment variables.
+- Document every automation in its own README inside `automations/`.
+
+## Open questions
+- What does IsmailCo do / sell, and who is the audience?
+- Which platforms are the videos for?
