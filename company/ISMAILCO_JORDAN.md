@@ -12,20 +12,22 @@ The Jordanian branch of the Ismailiya group. **This is the company our videos an
 - **Services:** complete microbiology solutions (clinical & industry) · **24/7 after-sales service** · continuous scientific education for end users.
 - **Strategy pillars:** Our Team · Our Customers · Our Performance (after-sales).
 
-## Team (from website — check it is current)
-| Name | Role |
-|---|---|
-| Dr. Mwafaq Al-Ane | CEO |
-| Eng. Esam Al-Aane | General Manager |
-| Eng. Ala'a Almasri | Sales Manager |
-| Sharaf Alzo'bi | Service Engineer |
-| Raghda Assaf | Application Specialist & Sales |
-| Zaineh Isrewi | Application Specialist & Sales |
-| Nisreen Al-Iswed | Administration & Logistics |
-| Amani Ma'ali | Administration & Logistics |
-| Mohammad Yahiya | Accounting Manager |
-| Mohammad Jaber | Legal Accountant |
-| Omaimah Al-Ardah, Mohammad Bataineh | (roles not listed) |
+## Team (from the marketing manager, Dec 2026 — replaces the website list)
+| Name | Role | Responsibilities |
+|---|---|---|
+| (founder — name/title to confirm) | Owner & Managing Director | Owns and runs the company |
+| (user — name/title to confirm) | Marketing Manager | Marketing, social media, company image |
+| Eng. Alaa (Almasri) | Senior lead, with the company almost since it opened (official title to confirm) | Runs the company when management is away; manages the engineers; tenders; key accounts |
+| Zaineh (Isrewi) | Application Specialist | VITEK (clinical) and BACT/ALERT (clinical) |
+| Omaimah (Al-Ardah) | Application Specialist | Industrial microbiology, VIDAS and mini VIDAS |
+| Amani (Ma'ali) | Supply chain & principals | Contact with bioMérieux and other principals, purchase orders, stock; follows tenders |
+| Mohammad Yahiya | Accountant / Finance Manager | Finance |
+| Eng. Mohammad | Service Engineer | Installation, maintenance |
+| Eng. Yousef | Service Engineer | Installation, maintenance |
+| Mohammad Jaber | Auditor (temporary) | Tax and company audit — not for the profile |
+| Abdul Jawad | Office assistant | Office support — not for the profile |
+
+Staff total: 11 (incl. management). Website team list is outdated (e.g. Raghda Assaf, Sharaf Alzo'bi, Nisreen Al-Iswed, Mohammad Bataineh no longer listed here).
 
 ## Contact (public, from website)
 - Tel: +962 6 5664605 · Mobile: +962 795633189 · Fax: +962 6 5664671

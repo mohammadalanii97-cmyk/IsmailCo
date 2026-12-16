@@ -8,14 +8,17 @@ Claude updates this list after every step. ✅ = received.
 - [ ] Brand guide if one exists (official colors, fonts), or current business card / letterhead
 
 ## Priority 2 — content and facts
-- [ ] Sudan: name of the Ismailiya company there; any other new countries or companies
+- ✅ Sudan company name: skip (keep Sudan listed as a country)
 - [ ] Confirm old Ismailiya facts: shareholdings, Baghdad address, Iraq achievements; any newer achievements
-- [ ] Ismailco numbers today: staff, installed devices in Jordan per type (VITEK, BACT/ALERT, VIDAS, MS PRIME), number of hospitals and labs served
+- ✅ Staff and roles received (see `company/ISMAILCO_JORDAN.md`)
+- [ ] For the team page: founder's name and title; your name and title; Eng. Alaa's official title; is Eng. Esam Al-Aane still GM?; surnames of Eng. Mohammad and Eng. Yousef
+- [ ] Contact for profiles: your phone + Eng. Alaa's phone (backup); your email
+- [ ] Installed devices in Jordan per type (VITEK, BACT/ALERT, VIDAS, MS PRIME), number of hospitals and labs served
 - [ ] Customers we may name publicly; keep "90% market share" or not
 - [ ] What exactly we sell from MMQC and Agena Bioscience
 - [ ] Certificates: ISO, JFDA registration, bioMérieux exclusive distribution letter
 - [ ] Full office address in Amman; Facebook, Instagram, LinkedIn links
-- [ ] Profiles: English only, or Arabic version too
+- ✅ Profiles: English only
 
 ## Priority 3 — photos and media
 - [ ] Real photos: team, office, warehouse, installations at customer labs (with permission), events, trainings
