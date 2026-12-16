@@ -24,8 +24,20 @@ Times vary by chemistry and settings.
 ## Applications ✅
 Pharmacogenetics · Oncology · Hereditary genetics · Sample integrity
 
+## Panels ✅ (agenabio.com, Dec 2026; research use only unless run on MassARRAY Dx)
+| Application | Panels |
+|---|---|
+| Pharmacogenetics | VeriDose Core (85 Tier 1/2 SNPs/INDELs in 16 genes) · VeriDose CYP2D6 CNV (same plate as Core) · VeriDose DPYD Plus (AMP Tier 1/2 + 4 extra variants) |
+| Hereditary genetics | CFTR 100+ (all 100 ACMG CF-causing variants + 21 more) · HFE genotyping (hemochromatosis) · custom assays |
+| Mutation profiling (tissue) | iPLEX HS Lung, Colon, Melanoma · PIK3CA Breast |
+| Liquid biopsy (cfDNA) | UltraSEEK Lung, Colon, Melanoma, EGFR: down to 0.1 % allele frequency |
+| Others | Methylation, sample integrity, specimen validity |
+
 ## Consumables
-SpectroCHIP arrays; assay panels and kits (e.g. the CFTR 100 panel announced on the Agena site).
+SpectroCHIP arrays; iPLEX / UltraSEEK chemistry kits; custom assays ("Assays by Agena").
+
+## Ismailco on the Agena site ✅
+Agena's worldwide distributor list names **ISMAILCO Medical Company** for Jordan, but with an old address: Nablus St, Building 85, PO Box 182289, 11118 Amman, +96265664605. Ask Agena to update it.
 
 ## Images
 Official images saved in `company/profiles/assets/products/agena-*.jpg`.
