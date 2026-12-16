@@ -18,6 +18,8 @@ This repository is the home for all IsmailCo work: video production, business au
 - Ismailco is bioMérieux's exclusive distributor in Jordan since 2008 (company site: https://ismailcomedical.com).
 
 ## How we work
+- **After every step, end the reply with what is still missing** (files, facts, links) from `NEEDED.md`, most important first, and keep `NEEDED.md` up to date.
+- New files from the user arrive in `inbox/`; sort them into the right folders and tick them off in `NEEDED.md`.
 - Read this file at the start of every session. It is the source of truth for rules and style.
 - Before making a video, review `brand/` and the relevant material in `references/`.
 - Each video gets its own folder under `videos/` (copy `videos/_template/`). Name folders `YYYY-MM-DD-short-slug`.

@@ -1,0 +1,28 @@
+# What we still need
+
+Claude updates this list after every step. ✅ = received.
+
+## Priority 1 — for the profiles and all designs
+- [ ] Ismailco logo, original high-resolution file (AI / SVG / PDF / large PNG)
+- [ ] Ismailiya logo, original high-resolution file
+- [ ] Brand guide if one exists (official colors, fonts), or current business card / letterhead
+
+## Priority 2 — content and facts
+- [ ] Sudan: name of the Ismailiya company there; any other new countries or companies
+- [ ] Confirm old Ismailiya facts: shareholdings, Baghdad address, Iraq achievements; any newer achievements
+- [ ] Ismailco numbers today: staff, installed devices in Jordan per type (VITEK, BACT/ALERT, VIDAS, MS PRIME), number of hospitals and labs served
+- [ ] Customers we may name publicly; keep "90% market share" or not
+- [ ] What exactly we sell from MMQC and Agena Bioscience
+- [ ] Certificates: ISO, JFDA registration, bioMérieux exclusive distribution letter
+- [ ] Full office address in Amman; Facebook, Instagram, LinkedIn links
+- [ ] Profiles: English only, or Arabic version too
+
+## Priority 3 — photos and media
+- [ ] Real photos: team, office, warehouse, installations at customer labs (with permission), events, trainings
+- [ ] bioMérieux marketing material: distributor portal access or official high-res images and videos
+- [ ] Facebook page screenshots (About + best posts)
+- [ ] Example videos you like (for the video style)
+
+## Websites to check
+- [ ] ismailiyamedical.com: does it work? (Claude will request access when needed)
+- [ ] Any other site you want used: send the link
