@@ -12,7 +12,8 @@ Claude updates this list after every step. ✅ = received.
 - [ ] Confirm old Ismailiya facts: shareholdings, Baghdad address, Iraq achievements; any newer achievements
 - ✅ Staff and roles received (see `company/ISMAILCO_JORDAN.md`)
 - [ ] For the team page: founder's name and title; your name and title; Eng. Alaa's official title; is Eng. Esam Al-Aane still GM?; surnames of Eng. Mohammad and Eng. Yousef
-- [ ] Contact for profiles: your phone + Eng. Alaa's phone (backup); your email
+- ✅ Your phone and email added to both profiles
+- [ ] Confirm +962 79 563 3189 (from the website) is Eng. Alaa's mobile, used as backup
 - [ ] Installed devices in Jordan per type (VITEK, BACT/ALERT, VIDAS, MS PRIME), number of hospitals and labs served
 - [ ] Customers we may name publicly; keep "90% market share" or not
 - [ ] What exactly we sell from MMQC and Agena Bioscience

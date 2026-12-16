@@ -31,6 +31,7 @@ Staff total: 11 (incl. management). Website team list is outdated (e.g. Raghda A
 
 ## Contact (public, from website)
 - Tel: +962 6 5664605 · Mobile: +962 795633189 · Fax: +962 6 5664671
+- Marketing (main contact for profiles): +962 77 880 0010 · mohammad@ismailcomedical.com
 - Email: alaa@ismailcomedical.com · PO Box 16122, Amman, Jordan
 - Website: https://ismailcomedical.com
 
