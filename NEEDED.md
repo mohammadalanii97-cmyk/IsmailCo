@@ -3,7 +3,7 @@
 Claude updates this list after every step. ✅ = received.
 
 ## Priority 1 — for the profiles and all designs
-- [ ] Ismailco logo: the same 180×75 file arrived twice, so a vector redraw was made (`brand/logo/draft-v1/`). **Approve it or say what to change**; if the designer's original file turns up later, it still wins
+- ✅ Ismailco logo: vector redraw approved (tube in front of the S), in `brand/logo/` and used in both profiles
 - [ ] Ismailiya logo, original high-resolution file
 - [ ] Brand guide if one exists (official colors, fonts), or current business card / letterhead
 

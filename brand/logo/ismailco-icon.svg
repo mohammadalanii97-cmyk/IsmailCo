@@ -5,6 +5,8 @@
 <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C9C9CB"/><stop offset=".45" stop-color="#FFFFFF"/><stop offset="1" stop-color="#B5B5B8"/></linearGradient>
 <linearGradient id="liquid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E8212E" stop-opacity=".55"/><stop offset="1" stop-color="#B3161F" stop-opacity=".85"/></linearGradient>
 </defs>
+<path d="M44.5,23 C42.5,16.5 37.5,14.5 31.5,14.5 C24,14.5 19.5,19.5 19.5,26 C19.5,34 26,37 32,39.8 C38.5,42.8 43.2,46.5 43.2,53.5 C43.2,61 37,65 28.5,65 C19,65 11.5,61.5 7.5,54" fill="none" stroke="url(#red)" stroke-width="7.4"/>
+<circle cx="7.5" cy="54" r="3.7" fill="url(#red)"/>
 <path d="M4.6,12.5 H11.4 V53 A3.4,3.4 0 0 1 4.6,53 Z" fill="url(#glass)" stroke="#A9A9AC" stroke-width=".45"/>
 <rect x="4.6" y="12.5" width="6.8" height="17.5" fill="url(#liquid)"/>
 <rect x="1" y="10.6" width="14.2" height="2.1" rx=".5" fill="url(#red)"/>
@@ -12,6 +14,4 @@
 <circle cx="6.4" cy="9" r=".8" fill="url(#red)"/>
 <circle cx="8.4" cy="16.5" r=".9" fill="#FFFFFF" fill-opacity=".8"/>
 <circle cx="7.3" cy="22" r=".7" fill="#FFFFFF" fill-opacity=".7"/>
-<path d="M44.5,23 C42.5,16.5 37.5,14.5 31.5,14.5 C24,14.5 19.5,19.5 19.5,26 C19.5,34 26,37 32,39.8 C38.5,42.8 43.2,46.5 43.2,53.5 C43.2,61 37,65 28.5,65 C19,65 11.5,61.5 7.5,54" fill="none" stroke="url(#red)" stroke-width="7.4"/>
-<circle cx="7.5" cy="54" r="3.7" fill="url(#red)"/>
 </svg>

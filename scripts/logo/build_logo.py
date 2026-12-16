@@ -36,7 +36,7 @@ def svg(mode):
     red_text = "#FFFFFF" if white else "#C8202A"
     icon_only = mode == "icon"
     vb = "0 0 52 75" if icon_only else "0 0 180 75"
-    glass = "rgba(255,255,255,0.25)" if white else "url(#glass)"
+    glass = "#D4555B" if white else "url(#glass)"
     liquid = "rgba(255,255,255,0.55)" if white else "url(#liquid)"
     parts = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{vb}">',
       '<defs>',
@@ -45,7 +45,10 @@ def svg(mode):
       '<linearGradient id="glass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C9C9CB"/><stop offset=".45" stop-color="#FFFFFF"/><stop offset="1" stop-color="#B5B5B8"/></linearGradient>',
       '<linearGradient id="liquid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E8212E" stop-opacity=".55"/><stop offset="1" stop-color="#B3161F" stop-opacity=".85"/></linearGradient>',
       '</defs>',
-      # test tube: glass body, red liquid in the upper part, rim
+      # the S first: its tail runs behind the tube, as in the original logo
+      f'<path d="{S_PATH}" fill="none" stroke="url(#red)" stroke-width="7.4"/>',
+      '<circle cx="7.5" cy="54" r="3.7" fill="url(#red)"/>',
+      # test tube (the I) in front of the S: glass body, red liquid in the upper part, rim
       f'<path d="M4.6,12.5 H11.4 V53 A3.4,3.4 0 0 1 4.6,53 Z" fill="{glass}" stroke="{"#FFFFFF" if white else "#A9A9AC"}" stroke-width=".45"/>',
       f'<rect x="4.6" y="12.5" width="6.8" height="17.5" fill="{liquid}"/>',
       f'<rect x="1" y="10.6" width="14.2" height="2.1" rx=".5" fill="url(#red)"/>',
@@ -54,9 +57,6 @@ def svg(mode):
       f'<circle cx="6.4" cy="9" r=".8" fill="url(#red)"/>',
       f'<circle cx="8.4" cy="16.5" r=".9" fill="{"#FFFFFF" if white else "#FFFFFF"}" fill-opacity=".8"/>',
       f'<circle cx="7.3" cy="22" r=".7" fill="#FFFFFF" fill-opacity=".7"/>',
-      # the S, whose tail forms the bottom of the tube
-      f'<path d="{S_PATH}" fill="none" stroke="url(#red)" stroke-width="7.4"/>',
-      '<circle cx="7.5" cy="54" r="3.7" fill="url(#red)"/>',
     ]
     if not icon_only:
         parts += [
