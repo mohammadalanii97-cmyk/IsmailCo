@@ -26,3 +26,7 @@ Claude updates this list after every step. ✅ = received.
 ## Websites to check
 - [ ] ismailiyamedical.com: does it work? (Claude will request access when needed)
 - [ ] Any other site you want used: send the link
+
+## Decisions to confirm
+- [ ] Ismailiya group profile still lists Thermo Fisher under laboratory brands (from the old profile, Iraq side): keep or remove?
+- [ ] ismailcomedical.com still shows Thermo Fisher / Indiko: update the website

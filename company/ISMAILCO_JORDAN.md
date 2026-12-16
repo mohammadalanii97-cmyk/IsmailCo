@@ -33,7 +33,7 @@ The Jordanian branch of the Ismailiya group. **This is the company our videos an
 - Website: https://ismailcomedical.com
 
 ## Product range on the website
-- **Clinical:** automated microbiology (VITEK 2 COMPACT, VITEK MS, BACT/ALERT 3D & VIRTUO, PREVI COLOR GRAM), manual microbiology (API ID strips, ETEST, CHROMID, bi-plates, RAPIDEC CARBA NP, fungal media), immunoassay (VIDAS, mini VIDAS, VIDAS 3), molecular (BIOFIRE FilmArray, NUCLISENS easyMAG/EasyQ, ARGENE), clinical chemistry (**Thermo Fisher Indiko / Indiko Plus**)
+- **Clinical:** automated microbiology (VITEK 2 COMPACT, VITEK MS, BACT/ALERT 3D & VIRTUO, PREVI COLOR GRAM), manual microbiology (API ID strips, ETEST, CHROMID, bi-plates, RAPIDEC CARBA NP, fungal media), immunoassay (VIDAS, mini VIDAS, VIDAS 3), molecular (BIOFIRE FilmArray, NUCLISENS easyMAG/EasyQ, ARGENE) — the website also still lists Thermo Fisher Indiko (clinical chemistry), but **the Thermo Fisher agency has ended (noted Dec 2026)**; the website needs updating
 - **Industry:** food (VIDAS food pathogens, TEMPO, culture media, Smasher, Dilumat), pharma (ENDONEXT, 3P, BIOBALL, SCANRDI, sterility media, BACT/ALERT VIRTUO platelets), blood bank, veterinary
 
 ## Agencies (brands we represent)
@@ -41,7 +41,6 @@ The Jordanian branch of the Ismailiya group. **This is the company our videos an
 |---|---|---|
 | **bioMérieux** | France | **Main focus right now.** In vitro diagnostics: microbiology, immunoassay, molecular |
 | **Agena Bioscience** | Germany / USA | Molecular (MassARRAY genetic testing) |
-| **Thermo Fisher Scientific** | USA | Clinical chemistry: Indiko / Indiko Plus (per website) |
 | **MMQC** | TBD | Molecular — kits / preventive maintenance (details TBD) |
 
 ## Customers

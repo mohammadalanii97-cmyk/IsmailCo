@@ -4,7 +4,7 @@ This repository is the home for all IsmailCo work: video production, business au
 
 ## Who we are
 - **Ismailco Medical (Jordan)** — the Jordanian branch of **Ismailiya Medical Company** (Iraq, est. 1979).
-- We are **laboratory equipment specialists in Jordan**: agents for bioMérieux (main focus), Agena Bioscience, part of Thermo Fisher, and MMQC.
+- We are **laboratory equipment specialists in Jordan**: agents for bioMérieux (main focus), Agena Bioscience and MMQC. (The Thermo Fisher agency has ended, as noted Dec 2026: do not list it as a partner.)
 - Customers: MOH hospitals and central labs, military hospitals, private lab chains (Biolab, Medlabs, Mega Lab), private hospital labs.
 - Videos target lab professionals and decision makers, not the general public (unless told otherwise).
 - Full details: `company/ISMAILCO_JORDAN.md` (our company) and `company/ISMAILIYA_GROUP.md` (parent group).
