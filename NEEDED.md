@@ -18,13 +18,15 @@ Claude updates this list after every step. ✅ = received.
 - [ ] Customers we may name publicly; keep "90% market share" or not
 - [ ] What exactly we sell from MMQC and Agena Bioscience
 - [ ] Certificates: ISO, JFDA registration, bioMérieux exclusive distribution letter
-- [ ] Full office address in Amman; Facebook, Instagram, LinkedIn links
+- ✅ Office address (Building 51, Al-Koufeh St., Um Uthainah) and Facebook link received, added to the profiles
+- [ ] Instagram and LinkedIn pages: not created yet; ready bios in `company/social/SOCIAL.md`. Send the links once they exist
+- [ ] Facebook page fixes (bio still names BioFire and Thermo Fisher): see `company/social/SOCIAL.md`
 - ✅ Profiles: English only
 
 ## Priority 3 — photos and media
 - [ ] Real photos: team, office, warehouse, installations at customer labs (with permission), events, trainings
 - [ ] bioMérieux marketing material: distributor portal access or official high-res images and videos
-- [ ] Facebook page screenshots (About + best posts)
+- [ ] Facebook screenshots of the best posts (About screenshot ✅ received)
 - [ ] Example videos you like (for the video style)
 
 ## Websites to check

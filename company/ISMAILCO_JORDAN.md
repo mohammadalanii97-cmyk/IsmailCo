@@ -33,6 +33,8 @@ Staff total: 11 (incl. management). Website team list is outdated (e.g. Raghda A
 - Tel: +962 6 5664605 · Mobile: +962 795633189 · Fax: +962 6 5664671
 - Marketing (main contact for profiles): +962 77 880 0010 · mohammad@ismailcomedical.com
 - Email: alaa@ismailcomedical.com · PO Box 16122, Amman, Jordan
+- Office: Building No. 51, Al-Koufeh St., Um Uthainah, Amman, Jordan (from the Facebook page)
+- Social: Facebook only so far, "Ismailco Medical Company", https://www.facebook.com/share/1A8v4Ht5d4/ (369 followers, Dec 2026). No Instagram or LinkedIn yet. See `company/social/SOCIAL.md`
 - Website: https://ismailcomedical.com
 
 ## Product range on the website
