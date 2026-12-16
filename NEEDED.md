@@ -3,7 +3,7 @@
 Claude updates this list after every step. ✅ = received.
 
 ## Priority 1 — for the profiles and all designs
-- [ ] Ismailco logo, original high-resolution file (AI / SVG / PDF / large PNG). Received only the 180×75 web version; ask the designer/printer who made the business cards, or approve a redrawn vector version
+- [ ] Ismailco logo: the same 180×75 file arrived twice, so a vector redraw was made (`brand/logo/draft-v1/`). **Approve it or say what to change**; if the designer's original file turns up later, it still wins
 - [ ] Ismailiya logo, original high-resolution file
 - [ ] Brand guide if one exists (official colors, fonts), or current business card / letterhead
 
