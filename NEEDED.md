@@ -19,6 +19,9 @@ Claude updates this list after every step. ✅ = received.
 - ✅ No customer names in public material; market share is 80% (updated in the profile)
 - ✅ MMQC: preventive-maintenance kits; Agena Bioscience: MassARRAY system (added to the profile)
 - [ ] MMQC: which country it is from (for the partner card)
+- [ ] Agena: which MassARRAY model we sell (MassARRAY Dx for diagnostics, or the research system) and which panels
+- [ ] Confirm VIDAS (classic) = 30 tests at once and mini VIDAS = 12 tests at once (used in the profile; not on bioMérieux's current site)
+- [ ] Which BACT/ALERT bottles, VITEK cards and VIDAS kits are registered in Jordan (the profile lists the full official range)
 - [ ] Certificates: ISO, JFDA registration, bioMérieux exclusive distribution letter
 - ✅ Office address (Building 51, Al-Koufeh St., Um Uthainah) and Facebook link received, added to the profiles
 - [ ] Instagram and LinkedIn pages: not created yet; ready bios in `company/social/SOCIAL.md`. Send the links once they exist
