@@ -11,16 +11,18 @@ Claude updates this list after every step. ✅ = received.
 - ✅ Sudan company name: skip (keep Sudan listed as a country)
 - [ ] Confirm old Ismailiya facts: shareholdings, Baghdad address, Iraq achievements; any newer achievements
 - ✅ Staff and roles received (see `company/ISMAILCO_JORDAN.md`)
-- [ ] For the team page: founder's name and title; your name and title; Eng. Alaa's official title; is Eng. Esam Al-Aane still GM?; surnames of Eng. Mohammad and Eng. Yousef
+- ✅ Team page added (page 11): Esam Al-Aane, General Manager; Mohammad Esam Al-Aane, Marketing Manager; engineers by first name
+- [ ] Eng. Alaa Almasri's official title: the profile says **Operations Manager**. Correct it if her title is different
 - ✅ Your phone and email added to both profiles
-- [ ] Confirm +962 79 563 3189 (from the website) is Eng. Alaa's mobile, used as backup
-- [ ] Installed devices in Jordan per type (VITEK, BACT/ALERT, VIDAS, MS PRIME), number of hospitals and labs served
-- [ ] Customers we may name publicly; keep "90% market share" or not
-- [ ] What exactly we sell from MMQC and Agena Bioscience
+- ✅ +962 79 563 3189 is Eng. Alaa's mobile (backup number)
+- [ ] **(you'll send tomorrow)** Installed devices in Jordan per type (VITEK, BACT/ALERT, VIDAS, MS PRIME), number of hospitals and labs served
+- ✅ No customer names in public material; market share is 80% (updated in the profile)
+- ✅ MMQC: preventive-maintenance kits; Agena Bioscience: MassARRAY system (added to the profile)
+- [ ] MMQC: which country it is from (for the partner card)
 - [ ] Certificates: ISO, JFDA registration, bioMérieux exclusive distribution letter
 - ✅ Office address (Building 51, Al-Koufeh St., Um Uthainah) and Facebook link received, added to the profiles
 - [ ] Instagram and LinkedIn pages: not created yet; ready bios in `company/social/SOCIAL.md`. Send the links once they exist
-- [ ] Facebook page fixes (bio still names BioFire and Thermo Fisher): see `company/social/SOCIAL.md`
+- [ ] Facebook page fixes: new bio now names bioMérieux, Agena Bioscience and MMQC; ready to paste in `company/social/SOCIAL.md`
 - ✅ Profiles: English only
 
 ## Priority 3 — photos and media

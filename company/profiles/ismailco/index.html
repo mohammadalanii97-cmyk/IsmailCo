@@ -51,6 +51,15 @@
   .back .contact { margin-top: 18mm; display: grid; grid-template-columns: 1fr 1fr; gap: 8mm 10mm; }
   .back .contact .l { font-size: 7.5pt; letter-spacing: .18em; text-transform: uppercase; opacity: .75; margin-bottom: 1.5mm; }
   .back .contact .v { font-size: 12pt; font-weight: 600; line-height: 1.45; }
+  .team { gap: 4mm; }
+  .member { display: flex; gap: 4mm; align-items: center; border: .3mm solid var(--line); border-radius: 3mm; padding: 4mm; }
+  .member .av { flex: 0 0 13mm; height: 13mm; border-radius: 50%; background: var(--soft); border: .4mm solid #E9C9CA; color: var(--accent); font-weight: 800; font-size: 11pt; display: flex; align-items: center; justify-content: center; }
+  .member.lead-m .nm { font-size: 10.5pt; white-space: nowrap; }
+  .member .nm { font-size: 11pt; font-weight: 800; color: var(--ink); }
+  .member .rl { font-size: 7.5pt; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); margin: .6mm 0 1mm; }
+  .member p { font-size: 8.8pt; line-height: 1.4; margin: 0; }
+  .member.lead-m { flex-direction: column; text-align: center; padding: 5mm 3mm; }
+  .member.lead-m .av { background: linear-gradient(160deg, #C9262D, #8E1419); color: #fff; border: 0; flex-basis: auto; width: 16mm; height: 16mm; font-size: 13pt; }
 </style>
 </head>
 <body>
@@ -151,8 +160,8 @@
     <div style="text-align:center"><img src="../assets/products/biomerieux-logo.png" style="height:52mm"></div>
   </div>
   <div class="grid2 mt8">
-    <div class="partner"><div class="name">Agena Bioscience</div><div class="role">Germany / USA</div><p>Molecular genetic analysis based on MassARRAY technology.</p></div>
-    <div class="partner"><div class="name">MMQC</div><div class="role">Molecular</div><p>Molecular solutions for laboratory quality.</p></div>
+    <div class="partner"><div class="name">Agena Bioscience</div><div class="role">Germany / USA · MassARRAY® system</div><p>The MassARRAY® system for high-throughput genetic analysis by mass spectrometry.</p></div>
+    <div class="partner"><div class="name">MMQC</div><div class="role">Preventive maintenance</div><p>Preventive-maintenance kits that keep laboratory instruments running reliably.</p></div>
   </div>
   <div class="card mt10" style="display:flex;gap:6mm;align-items:center">
     <img src="../assets/products/vitek-2-ast-cards.jpg" style="height:52mm">
@@ -288,21 +297,21 @@
   <h2>Our customers</h2>
   <div class="rule"></div>
   <div class="grid2">
-    <div class="card"><h3>Public sector</h3><ul class="ticks"><li>Ministry of Health hospitals and central laboratories</li><li>Royal Medical Services and military hospitals</li><li>Jordan Food &amp; Drug Administration</li><li>University research laboratories</li></ul></div>
-    <div class="card"><h3>Private sector</h3><ul class="ticks"><li>Private hospital laboratories</li><li>Private laboratory chains, including Biolab, Medlabs and Mega Lab</li><li>Food, pharmaceutical and veterinary industry labs</li></ul></div>
+    <div class="card"><h3>Public sector</h3><ul class="ticks"><li>Public hospitals and central laboratories</li><li>Military hospitals</li><li>Food and drug control laboratories</li><li>University research laboratories</li></ul></div>
+    <div class="card"><h3>Private sector</h3><ul class="ticks"><li>Private hospital laboratories</li><li>Leading private laboratory chains</li><li>Food, pharmaceutical and veterinary industry labs</li></ul></div>
   </div>
   <div class="kicker mt10">Selected projects in Jordan</div>
   <table class="t">
     <tr><th style="width:42%">Customer</th><th>Project</th></tr>
-    <tr><td><b>Ministry of Health</b></td><td>Complete bacteriology lab project: eight public hospitals upgraded with new systems and advanced training</td></tr>
+    <tr><td><b>Public hospitals</b></td><td>Complete bacteriology lab project: eight public hospitals upgraded with new systems and advanced training</td></tr>
     <tr><td><b>Military hospitals</b></td><td>Fully automated bacteriology and immunoassay laboratories for 10 military hospitals</td></tr>
     <tr><td><b>Private hospitals</b></td><td>Advanced fully automated bacteriology solutions for 11 private hospitals</td></tr>
-    <tr><td><b>Jordan FDA</b></td><td>Complete food-testing solutions</td></tr>
-    <tr><td><b>University of Jordan</b></td><td>Advanced fully automated molecular biology lab for the research department</td></tr>
+    <tr><td><b>Food control</b></td><td>Complete food-testing solutions for a national food and drug laboratory</td></tr>
+    <tr><td><b>University research</b></td><td>Advanced fully automated molecular biology lab for a university research department</td></tr>
   </table>
   <div class="card mt8" style="display:flex;gap:6mm;align-items:center">
-    <div class="stat" style="min-width:42mm"><div class="n" style="font-size:30pt">90%</div></div>
-    <p>Ismailco holds an estimated 90% share of automated microbiology laboratories in Jordan's private, MOH and Royal Medical Services hospitals.</p>
+    <div class="stat" style="min-width:42mm"><div class="n" style="font-size:30pt">80%</div></div>
+    <p>Ismailco holds an estimated 80% share of automated microbiology laboratories in Jordan's public, military and private hospitals.</p>
   </div>
   <img class="photo mt6" src="../assets/ismailco/event-2.jpg" style="height:34mm;object-position:center 60%">
   <div class="ftr"><span><b>Ismailco</b> Medical Company · Company Profile</span><span>9</span></div>
@@ -331,7 +340,38 @@
   <div class="ftr"><span><b>Ismailco</b> Medical Company · Company Profile</span><span>10</span></div>
 </section>
 
-<!-- 11. GROUP -->
+<!-- 11. TEAM -->
+<section class="page">
+  <div class="hdr"><img src="../assets/ismailco/logo-ismailco.png"><span class="sec">Our team</span></div>
+  <div class="kicker">The people behind the service</div>
+  <h2>A dedicated team,<br>close to every laboratory</h2>
+  <div class="rule"></div>
+  <p class="lead">A focused team of managers, application specialists, service engineers and supply-chain experts. Every installation is supported from the first tender to daily routine.</p>
+  <div class="kicker mt8">Management</div>
+  <div class="grid3 team">
+    <div class="member lead-m"><div class="av">EA</div><div><div class="nm">Esam Al-Aane</div><div class="rl">General Manager</div><p>Leads Ismailco and its partnerships.</p></div></div>
+    <div class="member lead-m"><div class="av">MA</div><div><div class="nm">Mohammad Esam Al-Aane</div><div class="rl">Marketing Manager</div><p>Brand, communication and customer events.</p></div></div>
+    <div class="member lead-m"><div class="av">AA</div><div><div class="nm">Eng. Alaa Almasri</div><div class="rl">Operations Manager</div><p>Service team, tenders and key accounts.</p></div></div>
+  </div>
+  <div class="kicker mt8">Application specialists</div>
+  <div class="grid2 team">
+    <div class="member"><div class="av">ZI</div><div><div class="nm">Zaineh Isrewi</div><div class="rl">Clinical microbiology</div><p>VITEK® and BACT/ALERT® in clinical laboratories.</p></div></div>
+    <div class="member"><div class="av">OA</div><div><div class="nm">Omaimah Al-Ardah</div><div class="rl">Industry &amp; immunoassay</div><p>Industrial microbiology, VIDAS® and mini VIDAS®.</p></div></div>
+  </div>
+  <div class="kicker mt8">Service engineering</div>
+  <div class="grid2 team">
+    <div class="member"><div class="av">M</div><div><div class="nm">Eng. Mohammad</div><div class="rl">Service Engineer</div><p>Installation, preventive maintenance and repairs.</p></div></div>
+    <div class="member"><div class="av">Y</div><div><div class="nm">Eng. Yousef</div><div class="rl">Service Engineer</div><p>Installation, preventive maintenance and repairs.</p></div></div>
+  </div>
+  <div class="kicker mt8">Supply chain &amp; finance</div>
+  <div class="grid2 team">
+    <div class="member"><div class="av">AM</div><div><div class="nm">Amani Ma'ali</div><div class="rl">Supply Chain &amp; Principals</div><p>Orders, stock and contact with our principals.</p></div></div>
+    <div class="member"><div class="av">MY</div><div><div class="nm">Mohammad Yahiya</div><div class="rl">Finance Manager</div><p>Accounts and finance.</p></div></div>
+  </div>
+  <div class="ftr"><span><b>Ismailco</b> Medical Company · Company Profile</span><span>11</span></div>
+</section>
+
+<!-- 12. GROUP -->
 <section class="page">
   <div class="hdr"><img src="../assets/ismailco/logo-ismailco.png"><span class="sec">Our group</span></div>
   <div class="kicker">Part of a regional group</div>
@@ -355,10 +395,10 @@
     <img class="photo" src="../assets/ismailiya/act-019.jpg" style="height:46mm">
     <img class="photo" src="../assets/ismailiya/act-018.jpg" style="height:46mm">
   </div>
-  <div class="ftr"><span><b>Ismailco</b> Medical Company · Company Profile</span><span>11</span></div>
+  <div class="ftr"><span><b>Ismailco</b> Medical Company · Company Profile</span><span>12</span></div>
 </section>
 
-<!-- 12. BACK COVER -->
+<!-- 13. BACK COVER -->
 <section class="page back">
   <div class="logo-box"><img src="../assets/ismailco/logo-ismailco.png"></div>
   <h2 style="font-size:30pt;margin-top:28mm">Let's build your<br>laboratory of tomorrow.</h2>

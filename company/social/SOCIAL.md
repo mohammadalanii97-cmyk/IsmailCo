@@ -10,13 +10,13 @@ Status (Dec 2026)
 
 Screenshot of the Facebook About section: `facebook-about-2026-12.png`.
 
-Only facts already in our profiles are used below. The "90% market share" claim is left out until it is confirmed.
+Only facts already in our profiles are used below. No customer names (marketing manager's rule). Market share, if used: about 80%.
 
 ## 1. Facebook: fixes needed now
 
 | Item | Now | Change to |
 |---|---|---|
-| Bio | "Authorized Distributor for BioMerieux, BioFire & ThermoFisher scientific cl" (cut off, and the Thermo Fisher agency has ended) | **bioMérieux exclusive distributor in Jordan since 2008 · Microbiology & immunoassay solutions** (96 characters; the Facebook bio limit is 101) |
+| Bio | "Authorized Distributor for BioMerieux, BioFire & ThermoFisher scientific cl" (cut off, and the Thermo Fisher agency has ended) | **Exclusive bioMérieux distributor in Jordan · Agena Bioscience & MMQC partner · Lab solutions** (92 characters; the Facebook bio limit is 101) |
 | Category | Medical Lab (sounds like a lab that does tests for patients) | **Medical Supply Store** or **Medical & Health**. Keep one category |
 | Address | Building No.51 - AL_Koufeh st. - Um_Uthainah - AMMAN - JORDAN | Building No. 51, Al-Koufeh St., Um Uthainah, Amman, Jordan |
 | Username | Shared link only | Set a clean username, e.g. facebook.com/**ismailcomedical**, so it can be printed in the profile and on business cards |
@@ -33,8 +33,9 @@ Only facts already in our profiles are used below. The "90% market share" claim 
 
 ```
 Exclusive bioMérieux distributor in Jordan since 2008
-Blood culture · ID/AST · Immunoassay
-Part of Ismailiya Medical Group, est. 1979
+Agena Bioscience · MMQC
+Microbiology · Immunoassay · Genomics
+Part of Ismailiya Medical Group
 ```
 
 - **Link:** ismailcomedical.com (later: a link to the company profile PDF)
@@ -60,7 +61,7 @@ We equip hospital, military and private laboratories with complete solutions for
 
 Our team of application specialists and service engineers supports every installation, from training and validation to 24/7 technical service.
 
-We also represent Agena Bioscience and MMQC.
+We also represent Agena Bioscience, with the MassARRAY system for genetic analysis, and MMQC, for preventive-maintenance kits that keep laboratory instruments running reliably.
 ```
 
 - **Specialties:** Clinical microbiology, Blood culture, Identification and AST, Immunoassay, Industrial microbiology, Laboratory equipment, Technical service, bioMérieux
