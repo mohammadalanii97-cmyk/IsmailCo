@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ismailiya Medical Company — Group Profile</title>
+<link rel="stylesheet" href="../base.css">
+<style>
+  :root { --accent: #0E7FA0; --blue: #1D4F91; --green: #6DB33F; --ink: #14213D; --text: #3B4559; --muted: #8590A3; --line: #E2E8F0; --soft: #EFF6F8; }
+  .grad { background: linear-gradient(135deg, #1D4F91 0%, #0E7FA0 55%, #5DAE47 100%); }
+  .gradtext { background: linear-gradient(90deg, #1D4F91, #0E7FA0 60%, #5DAE47); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+  .cover { padding: 0; }
+  .cover .hero { position: absolute; inset: 0 0 auto 0; height: 168mm; }
+  .cover .hero::after { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 80% 20%, rgba(255,255,255,.22), transparent 50%); }
+  .cover .wave { position: absolute; left: 0; right: 0; top: 140mm; height: 40mm; }
+  .cover .logo { position: absolute; left: 18mm; top: 18mm; background: #fff; border-radius: 5mm; padding: 5mm 7mm; box-shadow: 0 3mm 10mm rgba(0,0,0,.2); }
+  .cover .logo img { height: 34mm; display: block; }
+  .cover .htitle { position: absolute; left: 18mm; right: 18mm; top: 78mm; color: #fff; }
+  .cover .htitle .kicker { color: rgba(255,255,255,.85); }
+  .cover .htitle h1 { color: #fff; font-size: 40pt; }
+  .cover .htitle p { color: rgba(255,255,255,.92); font-size: 13pt; margin-top: 4mm; max-width: 150mm; }
+  .cover .lower { position: absolute; left: 18mm; right: 18mm; top: 182mm; }
+  .page .hdr img { height: 11mm; }
+  .cover .strip { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 3mm; margin-top: 9mm; }
+  .cover .strip img { width: 100%; height: 44mm; object-fit: cover; border-radius: 3mm; }
+  .cover .pillars { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4mm; }
+  .cover .pillars div { border-top: 1mm solid var(--accent); padding-top: 3mm; font-size: 10pt; font-weight: 700; color: var(--ink); }
+  .cover .pillars div span { display: block; font-size: 8.5pt; font-weight: 400; color: var(--text); margin-top: 1mm; }
+  .cover .bottom { position: absolute; left: 18mm; right: 18mm; bottom: 16mm; display: flex; justify-content: space-between; align-items: flex-end; }
+  .cover .bottom .slogan { font-size: 20pt; font-weight: 800; letter-spacing: .04em; }
+  .cover .bottom .web { font-size: 9pt; color: var(--muted); text-align: right; }
+
+  .bluepanel { color: #fff; border-radius: 4mm; padding: 7mm; }
+  .bluepanel p, .bluepanel h3, .bluepanel li { color: #fff; }
+  .bluepanel .kicker { color: rgba(255,255,255,.8); }
+
+  .founder { display: grid; grid-template-columns: 78mm 1fr; gap: 9mm; align-items: center; }
+  .founder img { width: 100%; height: 92mm; object-fit: cover; border-radius: 4mm; }
+  .founder .name { font-size: 22pt; font-weight: 800; color: var(--ink); }
+  .founder .role { font-size: 10pt; font-weight: 600; color: var(--accent); margin-top: 1mm; }
+
+  .country { border: .3mm solid var(--line); border-radius: 3mm; padding: 6mm; }
+  .country .cn { font-size: 14pt; font-weight: 800; color: var(--ink); display: flex; justify-content: space-between; align-items: baseline; }
+  .country .cn small { font-size: 7.5pt; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
+  .country ul { margin-top: 2mm; }
+  .country li { font-size: 10.4pt; margin-bottom: 1.2mm; }
+  .country.hq { background: var(--soft); border-color: #C8E1E8; }
+
+  .div { border-radius: 4mm; padding: 7mm; min-height: 72mm; background: var(--soft); position: relative; overflow: hidden; }
+  .div .no { position: absolute; right: 4mm; top: 0; font-size: 46pt; font-weight: 800; color: rgba(14,127,160,.10); }
+  .div h3 { font-size: 14pt; }
+
+  .brands { display: flex; flex-wrap: wrap; gap: 3mm; }
+  .brands span { font-size: 11pt; font-weight: 600; color: var(--ink); border: .3mm solid var(--line); border-radius: 10mm; padding: 2.4mm 5mm; background: #fff; }
+
+  .share { display: flex; align-items: center; gap: 6mm; padding: 6.5mm 0; border-bottom: .3mm solid var(--line); }
+  .share .pct { font-size: 32pt; font-weight: 800; width: 40mm; }
+  .share .nm { font-size: 14pt; font-weight: 700; color: var(--ink); }
+  .share .lc { font-size: 10pt; color: var(--muted); }
+
+  .photos { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 3mm; }
+  .photos img { width: 100%; height: 44mm; object-fit: cover; border-radius: 2.5mm; }
+  .mags { display: flex; gap: 6mm; justify-content: center; }
+  .mags img { height: 66mm; border-radius: 1.5mm; box-shadow: 0 2mm 6mm rgba(0,0,0,.2); }
+
+  .back { color: #fff; }
+  .back p, .back h2 { color: #fff; }
+  .back .logo { background: #fff; border-radius: 5mm; padding: 5mm 7mm; display: inline-block; }
+  .back .logo img { height: 30mm; display: block; }
+  .back .office { margin-top: 10mm; display: grid; grid-template-columns: 1fr 1fr; gap: 8mm; }
+  .back .office .l { font-size: 7.5pt; letter-spacing: .18em; text-transform: uppercase; opacity: .8; margin-bottom: 2mm; }
+  .back .office .v { font-size: 11pt; line-height: 1.55; font-weight: 500; }
+</style>
+</head>
+<body>
+
+<!-- 1. COVER -->
+<section class="page cover">
+  <div class="hero grad"></div>
+  <svg class="wave" viewBox="0 0 210 40" preserveAspectRatio="none"><path d="M0,18 C40,40 80,0 130,14 C165,24 190,22 210,10 L210,40 L0,40 Z" fill="#fff"/></svg>
+  <div class="logo"><img src="../assets/ismailiya/logo-ismailiya.png" alt="Ismailiya Medical Company"></div>
+  <div class="htitle">
+    <div class="kicker">Group Profile</div>
+    <h1>Healthcare solutions<br>since 1979</h1>
+    <p>Laboratory, pharmaceutical, medical equipment and maintenance solutions across Iraq, the Middle East and beyond.</p>
+  </div>
+  <div class="lower">
+    <div class="pillars">
+      <div>Laboratory<span>Diagnostics systems and supplies</span></div>
+      <div>Pharmaceutical<span>Registration, import and supply</span></div>
+      <div>Medical equipment<span>Devices and turnkey projects</span></div>
+      <div>Maintenance<span>Certified engineering service</span></div>
+    </div>
+    <div class="strip"><img src="../assets/ismailiya/act-018.jpg"><img src="../assets/ismailiya/act-019.jpg" style="object-position:30% 50%"><img src="../assets/ismailco/event-18.jpg"></div>
+  </div>
+  <div class="bottom">
+    <div class="slogan gradtext">TOGETHER WE CARE</div>
+    <div class="web">www.ismailiyamedical.com<br>Iraq · Jordan · UAE · and beyond</div>
+  </div>
+</section>
+
+<!-- 2. FOUNDER -->
+<section class="page">
+  <div class="hdr"><img src="../assets/ismailiya/logo-ismailiya.png"><span class="sec">Our founder</span></div>
+  <div class="kicker">Leadership</div>
+  <h2>Built on more than four<br>decades of vision</h2>
+  <div class="rule"></div>
+  <div class="founder">
+    <img src="../assets/ismailiya/founder.png">
+    <div>
+      <div class="name">Dr. Mowafak A. Ismail</div>
+      <div class="role">Founder, CEO &amp; Main Shareholder</div>
+      <p class="mt6">Dr. Mowafak A. Ismail founded Ismailiya Medical Company in Baghdad in 1979. Under his leadership the company grew from a single office into a regional healthcare group with companies in the Middle East, Europe, North America and Asia.</p>
+      <p>His work has been featured in leading regional business publications, including <i>Arab Businessmen Magazine</i> and <i>Business Heads Magazine</i>.</p>
+    </div>
+  </div>
+  <div class="bluepanel grad mt10">
+    <div class="kicker">Our vision</div>
+    <p style="font-size:15pt;line-height:1.45;font-weight:600">To be the leaders in healthcare services, including laboratory, medical equipment and pharmaceutical products of high quality.</p>
+  </div>
+  <div class="ftr"><span><b>Ismailiya</b> Medical Company · Group Profile</span><span>2</span></div>
+</section>
+
+<!-- 3. ABOUT -->
+<section class="page">
+  <div class="hdr"><img src="../assets/ismailiya/logo-ismailiya.png"><span class="sec">About us</span></div>
+  <div class="kicker">Who we are</div>
+  <h2>One of the largest private<br>medical companies in Iraq</h2>
+  <div class="rule"></div>
+  <div class="grid2">
+    <div>
+      <p class="lead">Established in 1979, Ismailiya Medical Company is a private company and one of the major medical suppliers to both the public and private healthcare sectors in Iraq.</p>
+      <p class="mt4">We supply medical equipment and devices, laboratory systems and pharmaceutical products, from disposable healthcare materials to the largest hospital equipment, and we provide their maintenance. We proudly serve major hospitals, laboratories and care centers, as well as private hospitals.</p>
+      <p>For decades we have served the Ministry of Health public tenders through Kimadia, alongside the private market, as a trusted agent of more than 40 international corporations.</p>
+    </div>
+    <img class="photo" src="../assets/ismailiya/act-015.jpg" style="height:112mm">
+  </div>
+  <div class="grid4 mt10">
+    <div class="card stat"><div class="n">1979</div><div class="l">Founded in Baghdad, Iraq</div></div>
+    <div class="card stat"><div class="n">40+</div><div class="l">International corporations represented</div></div>
+    <div class="card stat"><div class="n">#1</div><div class="l">In laboratory medical supplies in Iraq</div></div>
+    <div class="card stat"><div class="n">7+</div><div class="l">Countries with group companies</div></div>
+  </div>
+  <div class="bluepanel grad mt8"><p style="font-size:12.5pt;font-weight:600;line-height:1.5">From disposable healthcare materials to complete laboratories and hospital turnkey projects, Ismailiya stays at the forefront of technology, with products that meet and exceed the needs of its customers.</p></div>
+  <div class="ftr"><span><b>Ismailiya</b> Medical Company · Group Profile</span><span>3</span></div>
+</section>
+
+<!-- 4. MISSION, GOALS, VALUES -->
+<section class="page">
+  <div class="hdr"><img src="../assets/ismailiya/logo-ismailiya.png"><span class="sec">Mission &amp; values</span></div>
+  <div class="kicker">What drives us</div>
+  <h2>Care in tune with tomorrow</h2>
+  <div class="rule"></div>
+  <div class="grid2">
+    <div class="card" style="padding:7mm">
+      <div class="kicker">Our mission</div>
+      <ul class="ticks"><li>To help provide quality care in key specialties, using the full potential of technology together with medical and managerial expertise.</li><li>To be the provider, partner and employer of choice.</li><li>Care in tune with tomorrow.</li></ul>
+    </div>
+    <div class="card" style="padding:7mm">
+      <div class="kicker">Our goals</div>
+      <ul class="ticks"><li>Introduce the best standard products to our markets.</li><li>Upgrade the knowledge of end users through local and international training.</li><li>Lead in healthcare turnkey projects.</li></ul>
+    </div>
+  </div>
+  <div class="kicker mt10">Our values</div>
+  <div class="grid4">
+    <div class="bluepanel grad" style="padding:6mm"><h3 style="font-size:15pt">Best<br>Product</h3><p style="font-size:9pt;opacity:.9">From the world's leading manufacturers.</p></div>
+    <div class="bluepanel grad" style="padding:6mm"><h3 style="font-size:15pt">Best<br>Standard</h3><p style="font-size:9pt;opacity:.9">Products that meet and exceed international standards.</p></div>
+    <div class="bluepanel grad" style="padding:6mm"><h3 style="font-size:15pt">Best<br>Price</h3><p style="font-size:9pt;opacity:.9">Real value for public and private customers.</p></div>
+    <div class="bluepanel grad" style="padding:6mm"><h3 style="font-size:15pt">Best<br>Service</h3><p style="font-size:9pt;opacity:.9">Certified engineers and continuous training.</p></div>
+  </div>
+  <div class="photos mt10" style="grid-template-columns:1fr 1fr 1fr">
+    <img src="../assets/ismailiya/act-016.jpg" style="height:60mm"><img src="../assets/ismailiya/act-010.jpg" style="height:60mm"><img src="../assets/ismailiya/act-017.jpg" style="height:60mm">
+  </div>
+  <div class="ftr"><span><b>Ismailiya</b> Medical Company · Group Profile</span><span>4</span></div>
+</section>
+
+<!-- 5. PRESENCE -->
+<section class="page">
+  <div class="hdr"><img src="../assets/ismailiya/logo-ismailiya.png"><span class="sec">Our presence</span></div>
+  <div class="kicker">Our group</div>
+  <h2>A regional group with<br>global reach</h2>
+  <div class="rule"></div>
+  <div class="grid2" style="gap:5mm">
+    <div class="country hq"><div class="cn">Iraq <small>Headquarters</small></div>
+      <ul class="ticks"><li><b>Baghdad</b>: main office (HQ)</li><li><b>Erbil</b>: Kurdistan region and Mosul (north)</li><li><b>Basra</b>: south</li><li><b>Najaf</b>: Euphrates region</li><li><b>Al Anbar</b>: west</li></ul></div>
+    <div class="country"><div class="cn">Jordan <small>Amman</small></div>
+      <ul class="ticks"><li>Ismailco Medical Company (Jordanian market)</li><li>Dallah Medical Company (import, storage, registration, logistics)</li><li>Ismailiya Logistic Office</li><li>Beverly Medical Trading</li><li>Royal Luxury Tours · Royal Luxury Shipping Co.</li></ul></div>
+    <div class="country"><div class="cn">United Arab Emirates</div><ul class="ticks"><li>Al-Jazeera Medical Co.</li></ul></div>
+    <div class="country"><div class="cn">Sudan</div><ul class="ticks"><li>Group company</li></ul></div>
+    <div class="country"><div class="cn">Germany</div><ul class="ticks"><li>Pharma-Roth</li></ul></div>
+    <div class="country"><div class="cn">United Kingdom</div><ul class="ticks"><li>UK Medical</li></ul></div>
+    <div class="country"><div class="cn">Canada</div><ul class="ticks"><li>West Coast Canada BioMedical Equipment Ltd.</li></ul></div>
+    <div class="country"><div class="cn">Malaysia</div><ul class="ticks"><li>Malaysian Lab and Biomedical</li></ul></div>
+  </div>
+  <div class="ftr"><span><b>Ismailiya</b> Medical Company · Group Profile</span><span>5</span></div>
+</section>
+
+<!-- 6. DIVISIONS -->
+<section class="page">
+  <div class="hdr"><img src="../assets/ismailiya/logo-ismailiya.png"><span class="sec">Our divisions</span></div>
+  <div class="kicker">What we do</div>
+  <h2>Four divisions,<br>one healthcare partner</h2>
+  <div class="rule"></div>
+  <div class="grid2">
+    <div class="div"><div class="no">01</div><h3>Laboratory</h3><p>Complete laboratory instruments and diagnostic supplies for public and private hospitals, blood banks and reference laboratories.</p><p class="small mt4"><b>Iraq:</b> Kimadia department, private market, marketing &amp; sales, maintenance.<br><b>Jordan:</b> Dallah Medical (logistics) and Ismailco Medical (Jordanian market).</p></div>
+    <div class="div"><div class="no">02</div><h3>Pharmaceutical</h3><p>Registration, importation and supply of medicines from leading European, Asian and Arab manufacturers.</p><p class="small mt4"><b>Iraq:</b> registration, Kimadia, marketing &amp; sales.<br><b>Jordan:</b> Dallah Medical (import, storage, registration, logistics).</p></div>
+    <div class="div"><div class="no">03</div><h3>Medical equipment &amp; appliances</h3><p>Medical devices and complete turnkey projects: intensive care, cardiac and open-heart surgery centers, and hemodialysis units.</p><p class="small mt4"><b>Iraq:</b> Kimadia, private market, maintenance.<br><b>Jordan:</b> Dallah Medical.</p></div>
+    <div class="div"><div class="no">04</div><h3>Maintenance</h3><p>Technical engineering services by engineers trained and certified by the manufacturers we represent, keeping equipment running and customers confident.</p><p class="small mt4">10+ specialist engineers across our main branches in Iraq.</p></div>
+  </div>
+  <div class="bluepanel grad mt8">
+    <div class="grid3">
+      <div><div class="kicker">Training</div><p>We train operators and customers locally and abroad to international standards.</p></div>
+      <div><div class="kicker">Awareness</div><p>Scientific events that raise healthcare and medical awareness.</p></div>
+      <div><div class="kicker">Relationships</div><p>Intensive staff training that protects our reputation and customer trust.</p></div>
+    </div>
+  </div>
+  <div class="ftr"><span><b>Ismailiya</b> Medical Company · Group Profile</span><span>6</span></div>
+</section>
+
+<!-- 7. ACHIEVEMENTS IRAQ -->
+<section class="page">
+  <div class="hdr"><img src="../assets/ismailiya/logo-ismailiya.png"><span class="sec">Achievements · Iraq</span></div>
+  <div class="kicker">Projects &amp; achievements</div>
+  <h2>Equipping Iraq's<br>laboratories</h2>
+  <div class="rule"></div>
+  <div class="grid4">
+    <div class="card stat"><div class="n">~580</div><div class="l">Immunoassay and virology devices installed</div></div>
+    <div class="card stat"><div class="n">80%</div><div class="l">Of labs supplied with blood gas, electrolyte, immunology and bacteriology analyzers</div></div>
+    <div class="card stat"><div class="n">12/18</div><div class="l">Provinces with complete bacteriology labs</div></div>
+    <div class="card stat"><div class="n">10+</div><div class="l">Years supplying diagnostics to the Iraqi MOH</div></div>
+  </div>
+  <div class="grid2 mt8">
+    <ul class="ticks">
+      <li>Central blood banks in <b>Baghdad, Mosul, Erbil and Sulaimaniya</b>, equipped with blood culture, immunoassay and virology systems</li>
+      <li>Full <b>HLA tissue-typing laboratory</b>, Medical City, Baghdad</li>
+      <li>Full laboratories for the <b>Mosul burn center</b>, <b>CMC Hospital Erbil</b> (A to Z) and the <b>Duhok Thalassemia center</b></li>
+      <li><b>Food-testing laboratories</b> in Baghdad and Hillah</li>
+    </ul>
+    <ul class="ticks">
+      <li>Cold rooms and cooling systems for the <b>Kimadia warehouse</b> and the Central Public Health Laboratory</li>
+      <li><b>Water-treatment automation</b> through UNICEF in nine provinces</li>
+      <li><b>Blood-grouping production line</b> with the Ministry of Industry, as a joint venture with Biotest / Bio-Rad</li>
+      <li><b>Microplate production line</b> with the MOH for the Iraqi blood bank</li>
+    </ul>
+  </div>
+  <div class="card mt8">
+    <h3>Turnkey projects</h3>
+    <p>Intensive care centers in Mosul province, cardiac and open-heart surgery centers, Salah Eldin and Diyala health directorates, complete hospital laboratories in Sulaimaniya, and renal hemodialysis centers in Sulaimaniya, Duhok, Najaf, Ramadi and other cities.</p>
+  </div>
+  <div class="ftr"><span><b>Ismailiya</b> Medical Company · Group Profile</span><span>7</span></div>
+</section>
+
+<!-- 8. ACHIEVEMENTS JORDAN -->
+<section class="page">
+  <div class="hdr"><img src="../assets/ismailiya/logo-ismailiya.png"><span class="sec">Achievements · Jordan</span></div>
+  <div class="kicker">Projects &amp; achievements</div>
+  <h2>Jordan: through<br>Ismailco Medical</h2>
+  <div class="rule"></div>
+  <p class="lead">In Jordan the group operates through Ismailco Medical Company, exclusive distributor of bioMérieux since 2008, which specializes in complete microbiology solutions for clinical and industrial laboratories.</p>
+  <table class="t mt8">
+    <tr><th style="width:38%">Customer</th><th>Project</th></tr>
+    <tr><td><b>Ministry of Health</b></td><td>Complete bacteriology lab project: eight public hospitals upgraded with new systems and advanced training</td></tr>
+    <tr><td><b>Military hospitals</b></td><td>Fully automated bacteriology and immunoassay laboratories for 10 military hospitals</td></tr>
+    <tr><td><b>Private hospitals</b></td><td>Advanced fully automated bacteriology solutions for 11 private hospitals</td></tr>
+    <tr><td><b>Jordan Food &amp; Drug Administration</b></td><td>Complete food-testing solutions</td></tr>
+    <tr><td><b>University of Jordan</b></td><td>Advanced fully automated molecular biology lab for the research department</td></tr>
+  </table>
+  <div class="grid2 mt8" style="grid-template-columns: 1fr 1.3fr; align-items:center">
+    <img src="../assets/ismailco/logo-ismailco.png" style="width:80%">
+    <div class="photos" style="grid-template-columns:1fr 1fr"><img src="../assets/ismailco/event-18.jpg" style="height:62mm"><img src="../assets/ismailco/event-23.jpg" style="height:62mm"></div>
+  </div>
+  <div class="ftr"><span><b>Ismailiya</b> Medical Company · Group Profile</span><span>8</span></div>
+</section>
+
+<!-- 9. BRANDS -->
+<section class="page">
+  <div class="hdr"><img src="../assets/ismailiya/logo-ismailiya.png"><span class="sec">Our partners</span></div>
+  <div class="kicker">Global partners</div>
+  <h2>Trusted agent of<br>world-leading brands</h2>
+  <div class="rule"></div>
+  <h3 class="accent">Laboratory</h3>
+  <div class="brands mt4"><span>bioMérieux</span><span>Thermo Fisher Scientific</span><span>Horiba Medical</span><span>i-SENS</span><span>Agena Bioscience</span></div>
+  <h3 class="accent mt10">Pharmaceutical</h3>
+  <div class="brands mt4"><span>CSL Behring</span><span>Hameln</span><span>Pharma Roth</span><span>Dong-A Pharm</span><span>Biotest</span><span>Biocodex</span><span>Al-Hayat Pharmaceuticals</span><span>Innothera</span><span>Pierre Fabre</span><span>Medac</span><span>LG Life Sciences</span><span>STADA</span><span>Qatar Pharma</span></div>
+  <h3 class="accent mt10">Medical equipment</h3>
+  <div class="brands mt4"><span>Storz Medical</span><span>ClaroNav</span><span>MedGyn</span><span>Advanced Bionics</span><span>ATMOS MedizinTechnik</span></div>
+  <div class="card mt10" style="display:flex;gap:6mm;align-items:center">
+    <img src="../assets/ismailiya/act-019.jpg" style="width:80mm;height:48mm;object-fit:cover;border-radius:2.5mm">
+    <p>Our engineers and specialists are trained and certified by the companies we represent, to ensure smooth operation, protect our reputation and raise healthcare awareness.</p>
+  </div>
+  <div class="ftr"><span><b>Ismailiya</b> Medical Company · Group Profile</span><span>9</span></div>
+</section>
+
+<!-- 10. INVESTMENTS & FUTURE -->
+<section class="page">
+  <div class="hdr"><img src="../assets/ismailiya/logo-ismailiya.png"><span class="sec">Investments</span></div>
+  <div class="kicker">Investments</div>
+  <h2>Shareholdings</h2>
+  <div class="rule"></div>
+  <div class="share"><div class="pct gradtext">50%</div><div><div class="nm">Pharma-Roth</div><div class="lc">Pharmaceuticals · Germany</div></div></div>
+  <div class="share"><div class="pct gradtext">30%</div><div><div class="nm">Advanced Pharmaceutical Industry</div><div class="lc">Pharmaceutical manufacturing · Iraq</div></div></div>
+  <div class="share"><div class="pct gradtext">20%</div><div><div class="nm">Al-Hayat Pharmaceutical Industries</div><div class="lc">Pharmaceutical manufacturing · Jordan</div></div></div>
+  <div class="share"><div class="pct gradtext">10%</div><div><div class="nm">CMC Hospital</div><div class="lc">Hospital · Erbil, Iraq</div></div></div>
+  <div class="bluepanel grad mt10">
+    <div class="kicker">Looking ahead</div>
+    <h3 style="font-size:16pt">Local pharmaceutical manufacturing</h3>
+    <p>Our future vision for the pharmaceutical division is production in our factory in Iraq under license from well-known pharmaceutical companies (such as STADA), including an injection line.</p>
+  </div>
+  <div class="photos mt8" style="grid-template-columns:1fr 1fr"><img src="../assets/ismailiya/act-016.jpg" style="height:48mm"><img src="../assets/ismailiya/act-017.jpg" style="height:48mm;object-position:50% 40%"></div>
+  <div class="ftr"><span><b>Ismailiya</b> Medical Company · Group Profile</span><span>10</span></div>
+</section>
+
+<!-- 11. ACTIVITIES & MEDIA -->
+<section class="page">
+  <div class="hdr"><img src="../assets/ismailiya/logo-ismailiya.png"><span class="sec">Activities &amp; media</span></div>
+  <div class="kicker">Activities</div>
+  <h2>Conferences, seminars,<br>training and exhibitions</h2>
+  <div class="rule"></div>
+  <div class="photos">
+    <img src="../assets/ismailiya/act-018.jpg"><img src="../assets/ismailiya/act-015.jpg"><img src="../assets/ismailiya/act-016.jpg">
+    <img src="../assets/ismailco/event-13.jpg"><img src="../assets/ismailco/event-37.jpg"><img src="../assets/ismailiya/act-019.jpg">
+  </div>
+  <div class="kicker mt10">In the media</div>
+  <div class="grid2" style="grid-template-columns: 1fr 1.2fr; align-items:center">
+    <p>Our founder and the group's story have been featured in leading regional business magazines, including <b>Arab Businessmen Magazine</b> and <b>Business Heads Magazine</b>.</p>
+    <div class="mags"><img src="../assets/ismailiya/mag-012.jpg"><img src="../assets/ismailiya/mag-013.jpg"></div>
+  </div>
+  <div class="ftr"><span><b>Ismailiya</b> Medical Company · Group Profile</span><span>11</span></div>
+</section>
+
+<!-- 12. BACK -->
+<section class="page back grad">
+  <div class="logo"><img src="../assets/ismailiya/logo-ismailiya.png"></div>
+  <h2 style="font-size:32pt;margin-top:24mm">Together we care.</h2>
+  <p style="font-size:12.5pt;opacity:.92;max-width:145mm">Partner with Ismailiya Medical Company for laboratory, pharmaceutical, medical equipment and maintenance solutions.</p>
+  <div class="office">
+    <div><div class="l">Headquarters · Iraq</div><div class="v">Palestine Street, Baghdad<br>P.O. Box 38092</div></div>
+    <div><div class="l">Jordan</div><div class="v">Ismailco Medical Company<br>P.O. Box 16122, Amman<br>+962 6 566 4605<br>ismailcomedical.com</div></div>
+    <div><div class="l">Website</div><div class="v">www.ismailiyamedical.com</div></div>
+    <div><div class="l">Group companies</div><div class="v">Iraq · Jordan · UAE · Sudan<br>Germany · UK · Canada · Malaysia</div></div>
+  </div>
+</section>
+
+</body>
+</html>

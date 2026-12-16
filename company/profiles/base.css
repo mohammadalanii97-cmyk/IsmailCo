@@ -1,0 +1,58 @@
+/* Shared layout for A4 company profiles (rendered to PDF with render.js) */
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { font-family: "Inter", "DejaVu Sans", sans-serif; color: var(--ink); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { background: #e9e9e9; }
+
+.page {
+  width: 210mm; height: 297mm; position: relative; overflow: hidden;
+  background: #fff; page-break-after: always; break-after: page;
+  padding: 22mm 18mm 20mm;
+}
+.page:last-child { page-break-after: auto; break-after: auto; }
+@media screen { .page { margin: 10mm auto; box-shadow: 0 2px 12px rgba(0,0,0,.15); } }
+
+/* header strip + footer on inner pages */
+.page .hdr { position: absolute; top: 0; left: 0; right: 0; height: 14mm; display: flex; align-items: center; justify-content: space-between; padding: 0 18mm; }
+.page .hdr img { height: 8mm; }
+.page .hdr .sec { font-size: 7.5pt; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+.page .ftr { position: absolute; bottom: 0; left: 0; right: 0; height: 12mm; display: flex; align-items: center; justify-content: space-between; padding: 0 18mm; font-size: 7pt; color: var(--muted); border-top: 0.3mm solid var(--line); }
+.page .ftr b { color: var(--accent); font-weight: 700; }
+
+/* typography */
+.kicker { font-size: 8pt; letter-spacing: .22em; text-transform: uppercase; font-weight: 700; color: var(--accent); margin-bottom: 3mm; }
+h1 { font-size: 30pt; line-height: 1.05; font-weight: 800; letter-spacing: -.02em; color: var(--ink); }
+h2 { font-size: 26pt; line-height: 1.12; font-weight: 800; letter-spacing: -.015em; color: var(--ink); margin-bottom: 5mm; }
+h3 { font-size: 12.5pt; font-weight: 700; color: var(--ink); margin-bottom: 1.5mm; }
+p, li { font-size: 10.4pt; line-height: 1.6; color: var(--text); }
+p + p { margin-top: 2.5mm; }
+.lead { font-size: 13pt; line-height: 1.5; color: var(--text); font-weight: 400; }
+.small { font-size: 8.6pt; color: var(--muted); line-height: 1.45; }
+.accent { color: var(--accent); }
+ul.ticks { list-style: none; }
+ul.ticks li { position: relative; padding-left: 5mm; margin-bottom: 1.4mm; }
+ul.ticks li::before { content: ""; position: absolute; left: 0; top: 2.1mm; width: 2mm; height: 2mm; border-radius: 50%; background: var(--accent); }
+
+/* layout helpers */
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 7mm; }
+.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5mm; }
+.grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4mm; }
+.mt4 { margin-top: 4mm; } .mt6 { margin-top: 6mm; } .mt8 { margin-top: 8mm; } .mt10 { margin-top: 10mm; }
+.rule { width: 16mm; height: 1.2mm; background: var(--accent); border-radius: 1mm; margin: 4mm 0 6mm; }
+
+.card { background: var(--soft); border-radius: 3mm; padding: 5mm; }
+.card.line { background: #fff; border: 0.3mm solid var(--line); }
+.stat .n { font-size: 24pt; font-weight: 800; color: var(--accent); letter-spacing: -.02em; line-height: 1; }
+.stat .l { font-size: 8.8pt; color: var(--text); margin-top: 1.5mm; line-height: 1.35; }
+
+.photo { width: 100%; object-fit: cover; border-radius: 3mm; display: block; }
+.prod { background: #fff; border: 0.3mm solid var(--line); border-radius: 3mm; padding: 4mm; display: flex; flex-direction: column; }
+.prod img { width: 100%; height: 50mm; object-fit: contain; margin-bottom: 3mm; }
+.prod h3 { font-size: 11.5pt; }
+.prod p, .prod li { font-size: 9.2pt; line-height: 1.5; }
+.tag { display: inline-block; font-size: 7pt; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); background: var(--soft); border-radius: 1mm; padding: .8mm 2mm; margin-bottom: 2mm; }
+
+table.t { width: 100%; border-collapse: collapse; font-size: 9.4pt; }
+table.t th { text-align: left; font-size: 7.2pt; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); padding: 1.8mm 2mm; border-bottom: 0.4mm solid var(--ink); }
+table.t td { padding: 2.6mm 2mm; border-bottom: 0.25mm solid var(--line); color: var(--text); vertical-align: top; line-height: 1.4; }
+table.t td b { color: var(--ink); }

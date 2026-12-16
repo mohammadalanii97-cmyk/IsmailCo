@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ismailco Medical Company — Company Profile</title>
+<link rel="stylesheet" href="../base.css">
+<style>
+  :root { --accent: #BF2228; --accent2: #8E1419; --ink: #1E1E24; --text: #3F3F48; --muted: #8A8A94; --line: #E4E4E8; --soft: #F7F2F2; }
+
+  /* cover */
+  .cover { padding: 0; }
+  .cover .top { padding: 20mm 18mm 0; }
+  .cover .top img { height: 22mm; }
+  .cover .title { position: absolute; left: 18mm; right: 18mm; top: 62mm; }
+  .cover .title h1 { font-size: 40pt; }
+  .cover .title .sub { font-size: 13pt; color: var(--text); margin-top: 5mm; max-width: 140mm; line-height: 1.45; }
+  .cover .band { position: absolute; left: 0; right: 0; bottom: 0; height: 96mm; background: linear-gradient(160deg, #C9262D 0%, #8E1419 100%); }
+  .cover .band::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 85% 15%, rgba(255,255,255,.18), transparent 45%); }
+  .cover .devices { position: absolute; left: 14mm; right: 14mm; bottom: 42mm; height: 80mm; background: #fff; border-radius: 5mm; box-shadow: 0 4mm 12mm rgba(0,0,0,.28); display: flex; align-items: flex-end; justify-content: space-around; padding: 6mm 5mm; }
+  .cover .devices img { display: block; object-fit: contain; }
+  .cover .meta { position: absolute; left: 18mm; right: 18mm; bottom: 14mm; display: flex; justify-content: space-between; align-items: flex-end; color: #fff; }
+  .cover .meta .big { font-size: 15pt; font-weight: 700; }
+  .cover .meta .sm { font-size: 8.5pt; opacity: .85; margin-top: 1mm; }
+  .cover .meta .bmx { display: flex; align-items: center; gap: 3mm; font-size: 8pt; text-align: right; }
+  .cover .meta .bmx img { height: 16mm; background: #fff; border-radius: 50%; }
+
+  .redpanel { background: linear-gradient(160deg, #C9262D, #8E1419); color: #fff; border-radius: 4mm; padding: 7mm; }
+  .redpanel p, .redpanel h3 { color: #fff; }
+  .redpanel .kicker { color: rgba(255,255,255,.8); }
+
+  .flow { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; margin-top: 6mm; }
+  .flow .step { position: relative; padding: 0 3mm; text-align: center; }
+  .flow .step .num { width: 11mm; height: 11mm; border-radius: 50%; background: var(--accent); color: #fff; font-weight: 800; font-size: 11pt; display: flex; align-items: center; justify-content: center; margin: 0 auto 3mm; position: relative; z-index: 2; }
+  .flow .step:not(:last-child)::after { content: ""; position: absolute; top: 5.5mm; left: 50%; width: 100%; height: .6mm; background: #E9C9CA; z-index: 1; }
+  .flow .step img { height: 46mm; width: 100%; object-fit: contain; margin-bottom: 2mm; }
+  .flow .step h3 { font-size: 11pt; }
+  .flow .step p { font-size: 9pt; line-height: 1.45; }
+
+  .partner { border: .3mm solid var(--line); border-radius: 3mm; padding: 5mm; }
+  .partner .name { font-size: 13pt; font-weight: 800; color: var(--ink); }
+  .partner .role { font-size: 7.5pt; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin: 1mm 0 2mm; }
+
+  .gallery { display: grid; grid-template-columns: 2fr 1fr 1fr; grid-template-rows: 64mm 64mm; gap: 3mm; }
+  .gallery img { width: 100%; height: 100%; object-fit: cover; border-radius: 2.5mm; }
+  .gallery img:first-child { grid-row: span 2; }
+
+  .back { background: linear-gradient(160deg, #C9262D 0%, #8E1419 100%); color: #fff; }
+  .back p, .back h2, .back h3 { color: #fff; }
+  .back .logo-box { background: #fff; border-radius: 4mm; padding: 6mm 8mm; display: inline-block; }
+  .back .logo-box img { height: 22mm; display: block; }
+  .back .contact { margin-top: 18mm; display: grid; grid-template-columns: 1fr 1fr; gap: 8mm 10mm; }
+  .back .contact .l { font-size: 7.5pt; letter-spacing: .18em; text-transform: uppercase; opacity: .75; margin-bottom: 1.5mm; }
+  .back .contact .v { font-size: 12pt; font-weight: 600; line-height: 1.45; }
+</style>
+</head>
+<body>
+
+<!-- 1. COVER -->
+<section class="page cover">
+  <div class="top"><img src="../assets/ismailco/logo-ismailco.png" alt="Ismailco Medical Co."></div>
+  <div class="title">
+    <div class="kicker">Company Profile</div>
+    <h1>Complete Microbiology<br>Solutions for Jordan</h1>
+    <p class="sub">Laboratory systems, reagents, service and scientific education for clinical and industrial laboratories, since 2008.</p>
+  </div>
+  <div class="band"></div>
+  <div class="devices">
+    <img src="../assets/products/bact-alert-virtuo.jpg" style="height:66mm;max-width:34mm">
+    <img src="../assets/products/vitek-compact-pro.jpg" style="height:50mm;max-width:56mm">
+    <img src="../assets/products/vitek-ms-prime.jpg" style="height:56mm;max-width:40mm">
+    <img src="../assets/products/vidas-3.jpg" style="height:40mm;max-width:46mm">
+  </div>
+  <div class="meta">
+    <div><div class="big">Ismailco Medical Company</div><div class="sm">Amman, Jordan · Member of the Ismailiya Medical group</div></div>
+    <div class="bmx"><div>Exclusive distributor<br><b>bioMérieux</b> in Jordan</div><img src="../assets/products/biomerieux-logo.png"></div>
+  </div>
+</section>
+
+<!-- 2. ABOUT -->
+<section class="page">
+  <div class="hdr"><img src="../assets/ismailco/logo-ismailco.png"><span class="sec">About us</span></div>
+  <div class="kicker">Who we are</div>
+  <h2>Jordan's partner for<br>microbiology diagnostics</h2>
+  <div class="rule"></div>
+  <div class="grid2">
+    <div>
+      <p class="lead">Ismailco Medical Company was established in 2008 in Amman, Jordan. We supply laboratory equipment and reagents, and our core business is complete microbiology solutions for clinical and industrial laboratories.</p>
+      <p class="mt4">Since 2008 Ismailco has been the exclusive distributor of <b>bioMérieux (France)</b> in Jordan, bringing the world's leading microbiology and immunoassay systems to hospitals, reference laboratories and industry.</p>
+      <p>Our team of sales and application specialists and service engineers supports every customer from the first consultation to installation, training and 24/7 after-sales service.</p>
+    </div>
+    <div><img class="photo" src="../assets/ismailco/about-home.jpg" style="height:92mm"></div>
+  </div>
+  <div class="grid4 mt10">
+    <div class="card stat"><div class="n">2008</div><div class="l">Established in Amman, Jordan</div></div>
+    <div class="card stat"><div class="n">18 yrs</div><div class="l">Exclusive bioMérieux distributor in Jordan</div></div>
+    <div class="card stat"><div class="n">24/7</div><div class="l">After-sales service and support</div></div>
+    <div class="card stat"><div class="n">1979</div><div class="l">Backed by the Ismailiya Medical group</div></div>
+  </div>
+  <div class="grid3 mt8">
+    <div><h3>Clinical diagnostics</h3><p>Blood culture, identification, susceptibility testing and immunoassay for hospital and private laboratories.</p></div>
+    <div><h3>Industrial microbiology</h3><p>Quality-control solutions for food, pharmaceutical, blood bank and veterinary laboratories.</p></div>
+    <div><h3>Service &amp; education</h3><p>Certified engineers, application specialists and continuous scientific education for end users.</p></div>
+  </div>
+  <div class="ftr"><span><b>Ismailco</b> Medical Company · Company Profile</span><span>2</span></div>
+</section>
+
+<!-- 3. VISION / MISSION / STRATEGY -->
+<section class="page">
+  <div class="hdr"><img src="../assets/ismailco/logo-ismailco.png"><span class="sec">Vision &amp; mission</span></div>
+  <div class="kicker">What drives us</div>
+  <h2>Fastest and most accurate<br>results for every patient</h2>
+  <div class="rule"></div>
+  <div class="grid2">
+    <div class="redpanel">
+      <div class="kicker">Our vision</div>
+      <p style="font-size:13pt;line-height:1.45;font-weight:600">To be Jordan's number one company providing full microbiology solutions that give the fastest and most accurate lab results for labs, doctors and patients.</p>
+    </div>
+    <div class="card" style="padding:7mm">
+      <div class="kicker">Our mission</div>
+      <p style="font-size:11pt;line-height:1.5">To provide the best possible service to our customers in knowledge and education, beside practical support, by representing the best worldwide diagnostic companies and delivering the latest technologies to laboratories.</p>
+    </div>
+  </div>
+  <div class="kicker mt10">Our strategy</div>
+  <div class="grid3">
+    <div class="card line"><div class="tag">01</div><h3>Our team</h3><p>Engaging and empowering our team to work in an environment that inspires them to make a real difference for customers.</p></div>
+    <div class="card line"><div class="tag">02</div><h3>Our customers</h3><p>Putting customers first through partnership with hospitals and health organizations, for an outstanding, personalized experience.</p></div>
+    <div class="card line"><div class="tag">03</div><h3>Our performance</h3><p>Strong, sustainable performance through after-sales service that keeps our reputation and brands leading the market.</p></div>
+  </div>
+  <div class="kicker mt10">What we offer</div>
+  <div class="grid3">
+    <div><h3 class="accent">Complete solutions</h3><p>Full microbiology workflows for clinical and industrial labs: instruments, reagents, software and consumables.</p></div>
+    <div><h3 class="accent">24/7 service</h3><p>Round-the-clock after-sales service that responds quickly to customer needs and keeps systems running.</p></div>
+    <div><h3 class="accent">Scientific education</h3><p>Continuous training, workshops and scientific meetings for laboratory professionals.</p></div>
+  </div>
+  <div class="ftr"><span><b>Ismailco</b> Medical Company · Company Profile</span><span>3</span></div>
+</section>
+
+<!-- 4. PARTNERS -->
+<section class="page">
+  <div class="hdr"><img src="../assets/ismailco/logo-ismailco.png"><span class="sec">Our partners</span></div>
+  <div class="kicker">Global partners</div>
+  <h2>We represent world-leading<br>diagnostic companies</h2>
+  <div class="rule"></div>
+  <div class="grid2" style="grid-template-columns: 1.25fr 1fr; align-items:center">
+    <div>
+      <div class="partner" style="border-color:#E9C9CA;background:var(--soft)">
+        <div class="name">bioMérieux</div><div class="role">France · Exclusive distributor since 2008</div>
+        <p>A world leader in in vitro diagnostics for over 60 years. bioMérieux develops systems, reagents and software for private and hospital laboratories, mainly for infectious diseases, and applies the same expertise to industrial microbiology in food, pharmaceutical and cosmetic production.</p>
+      </div>
+    </div>
+    <div style="text-align:center"><img src="../assets/products/biomerieux-logo.png" style="height:52mm"></div>
+  </div>
+  <div class="grid3 mt8">
+    <div class="partner"><div class="name">Thermo Fisher Scientific</div><div class="role">USA</div><p>Clinical chemistry systems, including the Indiko and Indiko Plus analyzers.</p></div>
+    <div class="partner"><div class="name">Agena Bioscience</div><div class="role">Germany / USA</div><p>Molecular genetic analysis based on MassARRAY technology.</p></div>
+    <div class="partner"><div class="name">MMQC</div><div class="role">Molecular</div><p>Molecular solutions for laboratory quality.</p></div>
+  </div>
+  <div class="card mt10" style="display:flex;gap:6mm;align-items:center">
+    <img src="../assets/products/indiko-plus.png" style="height:56mm">
+    <div><div class="kicker">Beyond microbiology</div><p>Through our partners we also cover clinical chemistry and molecular diagnostics, so laboratories can rely on one trusted local partner for several disciplines.</p></div>
+  </div>
+  <div class="ftr"><span><b>Ismailco</b> Medical Company · Company Profile</span><span>4</span></div>
+</section>
+
+<!-- 5. MICROBIOLOGY WORKFLOW -->
+<section class="page">
+  <div class="hdr"><img src="../assets/ismailco/logo-ismailco.png"><span class="sec">Our solutions</span></div>
+  <div class="kicker">From sample to treatment</div>
+  <h2>A complete microbiology<br>workflow, from one partner</h2>
+  <div class="rule"></div>
+  <p class="lead">In sepsis every hour counts. Our bioMérieux solutions cover each step of the infection pathway, so clinicians receive faster, more reliable answers and can start the right targeted therapy sooner.</p>
+  <div class="flow mt8">
+    <div class="step"><div class="num">1</div><img src="../assets/products/bact-alert-virtuo.jpg"><h3>Detect</h3><p><b>BACT/ALERT</b> continuously monitors blood cultures and flags positives.</p></div>
+    <div class="step"><div class="num">2</div><img src="../assets/products/vitek-ms-prime.jpg"><h3>Identify</h3><p><b>VITEK MS PRIME</b> identifies the organism within minutes.</p></div>
+    <div class="step"><div class="num">3</div><img src="../assets/products/vitek-compact-pro.jpg"><h3>Treat right</h3><p><b>VITEK 2 COMPACT / COMPACT PRO</b>: susceptibility results with MICs in as little as 6–8 h.</p></div>
+    <div class="step"><div class="num">4</div><img src="../assets/products/vidas-3.jpg"><h3>Guide therapy</h3><p><b>VIDAS B·R·A·H·M·S PCT</b> supports antibiotic start and stop decisions.</p></div>
+  </div>
+  <div class="redpanel mt10">
+    <div class="grid3">
+      <div><div class="kicker">Faster</div><p>BACT/ALERT VIRTUO: 4 to 9 hours faster time to detection.</p></div>
+      <div><div class="kicker">Smarter</div><p>VITEK Advanced Expert System: 15,500+ bug–drug combinations and 3,800+ resistance phenotypes.</p></div>
+      <div><div class="kicker">Stewardship</div><p>Diagnostics at the heart of antimicrobial stewardship: the right antibiotic, at the right time.</p></div>
+    </div>
+  </div>
+  <p class="small mt4">Performance figures as published by bioMérieux.</p>
+  <div class="ftr"><span><b>Ismailco</b> Medical Company · Company Profile</span><span>5</span></div>
+</section>
+
+<!-- 6. BLOOD CULTURE -->
+<section class="page">
+  <div class="hdr"><img src="../assets/ismailco/logo-ismailco.png"><span class="sec">Blood culture</span></div>
+  <div class="kicker">Blood culture</div>
+  <h2>BACT/ALERT® systems</h2>
+  <div class="rule"></div>
+  <div class="grid2">
+    <div class="prod"><img src="../assets/products/bact-alert-3d.jpg"><div class="tag">Modular</div><h3>BACT/ALERT® 3D</h3>
+      <ul class="ticks"><li>Modules of 120 and 240 bottles, combined up to 480 and beyond</li><li>Colorimetric CO₂ sensor; seven detection algorithms</li><li>Bacteria, fungi and mycobacteria in one unit</li><li>24-hour delayed entry; low maintenance</li></ul></div>
+    <div class="prod"><img src="../assets/products/bact-alert-virtuo.jpg"><div class="tag">Fully automated</div><h3>BACT/ALERT® VIRTUO®</h3>
+      <ul class="ticks"><li>4 to 9 hours faster time to detection</li><li>Automated loading, scanning, incubation and unloading</li><li>Measures blood fill volume in every bottle</li><li>Modular capacity from 428 to 1,712 bottles</li></ul></div>
+  </div>
+  <div class="grid2 mt6" style="grid-template-columns: 1fr 1.6fr; align-items:center">
+    <img src="../assets/products/bact-alert-culture-media-bottles.jpg" style="width:100%;height:60mm;object-fit:contain">
+    <div>
+      <h3>BACT/ALERT® culture bottles</h3>
+      <table class="t">
+        <tr><th>Bottle</th><th>Use</th></tr>
+        <tr><td><b>FA PLUS</b></td><td>Aerobic, with antibiotic-neutralizing beads</td></tr>
+        <tr><td><b>FN PLUS</b></td><td>Anaerobic, with antibiotic-neutralizing beads</td></tr>
+        <tr><td><b>PF PLUS</b></td><td>Pediatric, 0.1–4 mL of blood</td></tr>
+        <tr><td><b>SA / SN</b></td><td>Standard aerobic / anaerobic</td></tr>
+        <tr><td><b>MP</b></td><td>Mycobacteria (non-blood specimens)</td></tr>
+      </table>
+    </div>
+  </div>
+  <p class="small mt4">Shatter-resistant plastic bottles, up to two-thirds lighter than glass, with fill-to marks for correct blood volume.</p>
+  <div class="ftr"><span><b>Ismailco</b> Medical Company · Company Profile</span><span>6</span></div>
+</section>
+
+<!-- 7. ID / AST -->
+<section class="page">
+  <div class="hdr"><img src="../assets/ismailco/logo-ismailco.png"><span class="sec">Identification &amp; AST</span></div>
+  <div class="kicker">Identification &amp; susceptibility</div>
+  <h2>VITEK® solutions</h2>
+  <div class="rule"></div>
+  <div class="grid3">
+    <div class="prod"><img style="height:40mm" src="../assets/products/vitek-2-compact.jpg"><div class="tag">ID / AST</div><h3>VITEK® 2 COMPACT</h3>
+      <ul class="ticks"><li>15, 30 or 60 card models</li><li>ID/AST results in as little as 6–8 h</li><li>Advanced Expert System validates every result</li></ul></div>
+    <div class="prod"><img style="height:40mm" src="../assets/products/vitek-compact-pro.jpg"><div class="tag">New generation</div><h3>VITEK® COMPACT PRO</h3>
+      <ul class="ticks"><li>15 cards, upgradeable to 30 or 60</li><li>Up to 20% faster loading; 40–50% fewer steps</li><li>Guided interface, full traceability</li></ul></div>
+    <div class="prod"><img style="height:40mm" src="../assets/products/vitek-ms-prime.jpg"><div class="tag">MALDI-TOF</div><h3>VITEK® MS PRIME</h3>
+      <ul class="ticks"><li>Identification within minutes</li><li>Load &amp; Go: up to 16 slides / 768 samples</li><li>One-click priority for urgent samples</li></ul></div>
+  </div>
+  <div class="grid2 mt6" style="grid-template-columns: 1fr 1.9fr; align-items:center">
+    <img src="../assets/products/vitek-2-ast-cards.jpg" style="width:100%;height:58mm;object-fit:contain">
+    <div>
+      <h3>VITEK® 2 ID &amp; AST cards</h3>
+      <table class="t">
+        <tr><th>ID card</th><th>For</th><th>Organisms</th></tr>
+        <tr><td><b>GN</b></td><td>Gram-negative bacilli</td><td>201</td></tr>
+        <tr><td><b>GP</b></td><td>Gram-positive cocci &amp; bacilli</td><td>135</td></tr>
+        <tr><td><b>ANC</b></td><td>Anaerobes &amp; Corynebacteria</td><td>104</td></tr>
+        <tr><td><b>NH</b></td><td>Neisseria &amp; Haemophilus</td><td>36</td></tr>
+        <tr><td><b>YST</b></td><td>Yeast</td><td>63</td></tr>
+      </table>
+      <table class="t mt4">
+        <tr><th>AST card family</th><th>Coverage</th></tr>
+        <tr><td><b>Gram-negative bacilli</b></td><td>86 antimicrobials + ESBL test</td></tr>
+        <tr><td><b>Staphylococci / Enterococci</b></td><td>68 antimicrobials + ICR test</td></tr>
+        <tr><td><b>Streptococci</b></td><td>18 antimicrobials + ICR, gentamicin synergy</td></tr>
+        <tr><td><b>Yeast</b></td><td>6 antifungals</td></tr>
+      </table>
+    </div>
+  </div>
+  <div class="ftr"><span><b>Ismailco</b> Medical Company · Company Profile</span><span>7</span></div>
+</section>
+
+<!-- 8. IMMUNOASSAY -->
+<section class="page">
+  <div class="hdr"><img src="../assets/ismailco/logo-ismailco.png"><span class="sec">Immunoassay</span></div>
+  <div class="kicker">On-demand immunoassay</div>
+  <h2>VIDAS®: 1 patient, 1 test, 1 result</h2>
+  <div class="rule"></div>
+  <div class="grid2">
+    <div>
+      <p class="lead">Single-test, ready-to-use kits with ELFA technology. Ideal for urgent testing day and night, with no wasted reagents.</p>
+      <ul class="ticks mt4"><li>80+ parameters, factory-calibrated</li><li>Reagents used straight from the refrigerator</li><li>VIDAS, mini VIDAS, VIDAS 3 and the stackable VIDAS KUBE</li><li>Low maintenance and high robustness</li></ul>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:3mm">
+      <div class="prod" style="padding:2mm"><img src="../assets/products/vidas-3.jpg" style="height:74mm;margin:0"></div>
+      <div class="prod" style="padding:2mm"><img src="../assets/products/vidas-kube.jpg" style="height:74mm;margin:0"></div>
+    </div>
+  </div>
+  <div class="grid3 mt8">
+    <div class="card"><h3 class="accent">Emergency &amp; critical care</h3><p>B·R·A·H·M·S PCT (20 min), hs Troponin I, NT-proBNP, D-Dimer Exclusion II, CK-MB, Myoglobin</p></div>
+    <div class="card"><h3 class="accent">Infectious diseases</h3><p>Hepatitis A, B, C, E · HIV DUO · Toxo, CMV, Rubella · EBV · H. pylori · Dengue · C. difficile</p></div>
+    <div class="card"><h3 class="accent">Immunochemistry</h3><p>Thyroid (TSH, FT4, FT3) · Fertility (AMH, LH, FSH, hCG) · Tumor markers · Vitamin D · Ferritin · B12</p></div>
+  </div>
+  <div class="redpanel mt8">
+    <div class="kicker">Spotlight · VIDAS® B·R·A·H·M·S PCT™</div>
+    <p>Procalcitonin rises within 4–6 hours of a bacterial infection and falls about 50% per day when it is controlled. The 2021 Surviving Sepsis Campaign guidelines recommend using PCT with clinical evaluation to decide when to stop antibiotics.</p>
+  </div>
+  <div class="ftr"><span><b>Ismailco</b> Medical Company · Company Profile</span><span>8</span></div>
+</section>
+
+<!-- 9. CUSTOMERS & PROJECTS -->
+<section class="page">
+  <div class="hdr"><img src="../assets/ismailco/logo-ismailco.png"><span class="sec">Customers &amp; projects</span></div>
+  <div class="kicker">Trusted across Jordan</div>
+  <h2>Our customers</h2>
+  <div class="rule"></div>
+  <div class="grid2">
+    <div class="card"><h3>Public sector</h3><ul class="ticks"><li>Ministry of Health hospitals and central laboratories</li><li>Royal Medical Services and military hospitals</li><li>Jordan Food &amp; Drug Administration</li><li>University research laboratories</li></ul></div>
+    <div class="card"><h3>Private sector</h3><ul class="ticks"><li>Private hospital laboratories</li><li>Private laboratory chains, including Biolab, Medlabs and Mega Lab</li><li>Food, pharmaceutical and veterinary industry labs</li></ul></div>
+  </div>
+  <div class="kicker mt10">Selected projects in Jordan</div>
+  <table class="t">
+    <tr><th style="width:42%">Customer</th><th>Project</th></tr>
+    <tr><td><b>Ministry of Health</b></td><td>Complete bacteriology lab project: eight public hospitals upgraded with new systems and advanced training</td></tr>
+    <tr><td><b>Military hospitals</b></td><td>Fully automated bacteriology and immunoassay laboratories for 10 military hospitals</td></tr>
+    <tr><td><b>Private hospitals</b></td><td>Advanced fully automated bacteriology solutions for 11 private hospitals</td></tr>
+    <tr><td><b>Jordan FDA</b></td><td>Complete food-testing solutions</td></tr>
+    <tr><td><b>University of Jordan</b></td><td>Advanced fully automated molecular biology lab for the research department</td></tr>
+  </table>
+  <div class="card mt8" style="display:flex;gap:6mm;align-items:center">
+    <div class="stat" style="min-width:42mm"><div class="n" style="font-size:30pt">90%</div></div>
+    <p>Ismailco holds an estimated 90% share of automated microbiology laboratories in Jordan's private, MOH and Royal Medical Services hospitals.</p>
+  </div>
+  <img class="photo mt6" src="../assets/ismailco/event-2.jpg" style="height:34mm;object-position:center 60%">
+  <div class="ftr"><span><b>Ismailco</b> Medical Company · Company Profile</span><span>9</span></div>
+</section>
+
+<!-- 10. SERVICE & EDUCATION -->
+<section class="page">
+  <div class="hdr"><img src="../assets/ismailco/logo-ismailco.png"><span class="sec">Service &amp; education</span></div>
+  <div class="kicker">By your side</div>
+  <h2>Service and scientific<br>education</h2>
+  <div class="rule"></div>
+  <div class="grid3">
+    <div><h3 class="accent">Installation &amp; validation</h3><p>From lab design and installation to on-site verification and LIS connectivity.</p></div>
+    <div><h3 class="accent">24/7 technical service</h3><p>Certified service engineers for preventive maintenance, repairs and fast response.</p></div>
+    <div><h3 class="accent">Application support</h3><p>Application specialists who train users and optimize everyday workflows.</p></div>
+  </div>
+  <div class="kicker mt10">Scientific meetings &amp; workshops</div>
+  <p>We organize scientific meetings, workshops and training sessions that bring together hundreds of laboratory professionals, doctors and decision makers from across Jordan.</p>
+  <div class="gallery mt6">
+    <img src="../assets/ismailco/event-18.jpg">
+    <img src="../assets/ismailco/event-13.jpg">
+    <img src="../assets/ismailco/event-1.jpg">
+    <img src="../assets/ismailco/event-23.jpg">
+    <img src="../assets/ismailco/event-37.jpg">
+  </div>
+  <div class="ftr"><span><b>Ismailco</b> Medical Company · Company Profile</span><span>10</span></div>
+</section>
+
+<!-- 11. GROUP -->
+<section class="page">
+  <div class="hdr"><img src="../assets/ismailco/logo-ismailco.png"><span class="sec">Our group</span></div>
+  <div class="kicker">Part of a regional group</div>
+  <h2>Member of the<br>Ismailiya Medical group</h2>
+  <div class="rule"></div>
+  <div class="grid2" style="grid-template-columns: 1.4fr 1fr; align-items:center">
+    <p class="lead">Ismailco is part of Ismailiya Medical Company, founded in Baghdad in 1979 by Dr. Mowafak A. Ismail. The group is one of the largest private medical suppliers in Iraq, with companies across the Middle East, Europe and North America, active in laboratory, pharmaceutical, medical equipment and maintenance.</p>
+    <img src="../assets/ismailiya/logo-ismailiya.png" style="width:100%">
+  </div>
+  <div class="grid4 mt10">
+    <div class="card stat"><div class="n">1979</div><div class="l">Group founded in Baghdad, Iraq</div></div>
+    <div class="card stat"><div class="n">40+</div><div class="l">International companies represented</div></div>
+    <div class="card stat"><div class="n">4</div><div class="l">Divisions: lab, pharma, equipment, maintenance</div></div>
+    <div class="card stat"><div class="n">7+</div><div class="l">Countries with group companies</div></div>
+  </div>
+  <div class="card line mt8">
+    <h3>Group presence</h3>
+    <p><b>Iraq</b> (Baghdad HQ, Erbil, Basra, Najaf, Anbar) · <b>Jordan</b> (Ismailco, Dallah Medical, Ismailiya Logistic Office) · <b>UAE</b> · <b>Sudan</b> · <b>Germany</b> · <b>United Kingdom</b> · <b>Canada</b> · <b>Malaysia</b></p>
+  </div>
+  <div class="grid2 mt8" style="gap:4mm">
+    <img class="photo" src="../assets/ismailiya/act-019.jpg" style="height:46mm">
+    <img class="photo" src="../assets/ismailiya/act-018.jpg" style="height:46mm">
+  </div>
+  <div class="ftr"><span><b>Ismailco</b> Medical Company · Company Profile</span><span>11</span></div>
+</section>
+
+<!-- 12. BACK COVER -->
+<section class="page back">
+  <div class="logo-box"><img src="../assets/ismailco/logo-ismailco.png"></div>
+  <h2 style="font-size:30pt;margin-top:28mm">Let's build your<br>laboratory of tomorrow.</h2>
+  <p style="font-size:12pt;opacity:.9;max-width:140mm">Talk to our team about blood culture, identification, susceptibility testing, immunoassay and industrial microbiology.</p>
+  <div class="contact">
+    <div><div class="l">Telephone</div><div class="v">+962 6 566 4605</div></div>
+    <div><div class="l">Mobile</div><div class="v">+962 79 563 3189</div></div>
+    <div><div class="l">Email</div><div class="v">alaa@ismailcomedical.com</div></div>
+    <div><div class="l">Website</div><div class="v">ismailcomedical.com</div></div>
+    <div><div class="l">Address</div><div class="v">P.O. Box 16122<br>Amman, Jordan</div></div>
+    <div><div class="l">Fax</div><div class="v">+962 6 566 4671</div></div>
+  </div>
+  <p style="position:absolute;bottom:14mm;left:18mm;right:18mm;font-size:7pt;opacity:.7">bioMérieux, BACT/ALERT, VIRTUO, VITEK, VIDAS and KUBE are trademarks of bioMérieux or its subsidiaries. B·R·A·H·M·S PCT is a trademark of Thermo Fisher Scientific. Product availability and performance claims as published by the manufacturers.</p>
+</section>
+
+</body>
+</html>
