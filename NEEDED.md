@@ -3,7 +3,7 @@
 Claude updates this list after every step. ✅ = received.
 
 ## Priority 1 — for the profiles and all designs
-- [ ] Ismailco logo, original high-resolution file (AI / SVG / PDF / large PNG)
+- [ ] Ismailco logo, original high-resolution file (AI / SVG / PDF / large PNG). Received only the 180×75 web version; ask the designer/printer who made the business cards, or approve a redrawn vector version
 - [ ] Ismailiya logo, original high-resolution file
 - [ ] Brand guide if one exists (official colors, fonts), or current business card / letterhead
 
@@ -28,5 +28,5 @@ Claude updates this list after every step. ✅ = received.
 - [ ] Any other site you want used: send the link
 
 ## Decisions to confirm
-- [ ] Ismailiya group profile still lists Thermo Fisher under laboratory brands (from the old profile, Iraq side): keep or remove?
-- [ ] ismailcomedical.com still shows Thermo Fisher / Indiko: update the website
+- ✅ Thermo Fisher: removed from Ismailco only; the Ismailiya group keeps it
+- [ ] Website updates: list ready in `company/website/WEBSITE_UPDATES.md`, pass it to the website manager

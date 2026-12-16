@@ -53,7 +53,7 @@ Best Product · Best Standard · Best Price · Best Service
 - CMC Hospital (Erbil, Iraq) — 10%
 
 ## Brands represented
-- **Laboratory:** Thermo Fisher Scientific (clinical chemistry), bioMérieux, Horiba Medical (hematology & hemostasis), i-SENS (electrolytes & blood gas)
+- **Laboratory:** Thermo Fisher Scientific (clinical chemistry; group level — the Jordan agency via Ismailco has ended, the group keeps it), bioMérieux, Horiba Medical (hematology & hemostasis), i-SENS (electrolytes & blood gas)
 - **Pharmaceutical:** CSL Behring, Hameln, Pharma Roth, Dong-A Pharm, Biotest, Biocodex, Al-Hayat Pharmaceuticals, Innothera, Pierre Fabre, Medac, LG Life Sciences, STADA, Qatar Pharma
 - **Medical equipment:** Storz Medical, ClaroNav, MedGyn, Advanced Bionics, ATMOS MedizinTechnik
 
