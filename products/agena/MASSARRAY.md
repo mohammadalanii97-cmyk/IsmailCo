@@ -2,7 +2,7 @@
 
 Source: https://www.agenabio.com/massarray-system/ (read Dec 2026). Facts below are ✅ from that page. Agena Bioscience is a subsidiary of Mesa Labs, Inc. (San Diego, USA).
 
-Ismailco sells the MassARRAY system (marketing manager, Dec 2026). **To confirm:** which model (MassARRAY Dx, the IVD/CE-IVD version, or the research-use system) and which panels.
+Ismailco supplies the complete MassARRAY System and works with all panels (marketing manager, Dec 2026). Ismailco is following up with Agena to fix the old address on their distributor list.
 
 ## System ✅
 - Open platform for targeted genetic analysis: end-point PCR + **MALDI-TOF mass spectrometry**.

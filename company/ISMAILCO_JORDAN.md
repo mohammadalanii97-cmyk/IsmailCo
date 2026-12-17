@@ -6,6 +6,8 @@ The Jordanian branch of the Ismailiya group. **This is the company our videos an
 - **Established 2008**, Amman, Jordan. Leading supplier of laboratory equipment and reagents; **core business: microbiology lab solutions** for clinical and industry labs.
 - **Exclusive distributor of bioMérieux (France) since 2008.**
 - Market share: **~80 % of automated microbiology labs** in Jordan's public, military and private hospitals (confirmed by the marketing manager, Dec 2026; the website still says 90 %).
+- **Certificates** (marketing manager, Dec 2026): ISO, Jordan FDA registration, FDA approved and CE-marked products, bioMérieux exclusivity. Scans not received yet.
+- **Kits:** Ismailco deals in every kit bioMérieux sells.
 - **Customer names are not to be used publicly** (marketing manager, Dec 2026): describe customers by sector only.
 - Sales split (website): ~80 % clinical diagnostics, ~20 % industrial microbiology.
 - **Vision:** To be Jordan's number one company providing full microbiology solutions that give the fastest and most accurate lab results for labs, doctors and patients.
@@ -18,7 +20,7 @@ The Jordanian branch of the Ismailiya group. **This is the company our videos an
 |---|---|---|
 | Esam Al-Aane | General Manager (owner) | Owns and runs the company |
 | Mohammad Esam Al-Aane | Marketing Manager | Marketing, social media, company image |
-| Eng. Alaa Almasri (she/her) | Senior lead, with the company almost since it opened. Profile uses "Operations Manager" (to confirm) | Runs the company when management is away; manages the engineers; tenders; key accounts. Mobile +962 79 563 3189 |
+| Eng. Alaa Almasri (she/her) | Operations Manager (confirmed); with the company almost since it opened | Runs the company when management is away; manages the engineers; tenders; key accounts. Mobile +962 79 563 3189 |
 | Zaineh (Isrewi) | Application Specialist | VITEK (clinical) and BACT/ALERT (clinical) |
 | Omaimah (Al-Ardah) | Application Specialist | Industrial microbiology, VIDAS and mini VIDAS |
 | Amani (Ma'ali) | Supply chain & principals | Contact with bioMérieux and other principals, purchase orders, stock; follows tenders |
@@ -46,8 +48,8 @@ Staff total: 11 (incl. management). Website team list is outdated (e.g. Raghda A
 | Brand | Origin | Notes |
 |---|---|---|
 | **bioMérieux** | France | **Main focus right now.** In vitro diagnostics: microbiology, immunoassay, molecular |
-| **Agena Bioscience** | Germany / USA | The **MassARRAY** system (genetic analysis by mass spectrometry) |
-| **MMQC** | TBD | **Preventive-maintenance kits** for instruments |
+| **Agena Bioscience** | Germany / USA | The complete **MassARRAY** System and all panels (see `products/agena/MASSARRAY.md`) |
+| **MMQC** | USA | **Preventive-maintenance kits** for instruments |
 
 ## Customers
 - **Ministry of Health (MOH):** public hospitals and central health centers / labs
